@@ -1,8 +1,14 @@
 # Milestone 2016.12
 
+* [] Continue widget API refinements
 * [] Implement core widgets
-* [] TODO
-* [] TODO
+* [] Iteration on dojo/stores and addition of REST and IndexedDB stores, and data transformation APIs
+* [] Widget i18n refinement
+* [] API documentation generation tooling
+* [] cli refinements including initial app
+* [] Migrate from RxJS Observables to ES8+ Observables shim
+* [] TypeScript 2.1 (async/await and additional types)
+* [] Review and refine `dojo/app` in context of recent widget refactor
 
 
 # Milestone 2016.11
