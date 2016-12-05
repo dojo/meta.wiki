@@ -36,8 +36,8 @@
 
 # Milestone 2016.09
 
-* Improvements to dojo-compose class system
-* Repackage to make packages more usable
-* Initial development on Example Monster Cards App
-* Updates to tooling and packaging making it easier to ship packages
-* Improve extensibility of widgets by downstream users
+* [] Improvements to dojo-compose class system
+* [] Repackage to make packages more usable
+* [] Initial development on Example Monster Cards App
+* [] Updates to tooling and packaging making it easier to ship packages
+* [] Improve extensibility of widgets by downstream users
