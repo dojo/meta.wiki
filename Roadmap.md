@@ -1,15 +1,28 @@
+# Milestone Post-Beta
+
+* [] Finish dgrid
+* [] Finish `dojo/dataviz`
+
+# Milestone 2017.01
+
+* [] Continue implementing core widgets
+* [] Finish `dojo/stores` beta
+* [] API documentation generation tooling
+* [] TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
+* [] `dojo/app` scene management
+
 # Milestone 2016.12
 
 * [] Continue widget API refinements
-* [] Implement core widgets
-* [] Iteration on dojo/stores and addition of REST and IndexedDB stores, and data transformation APIs
+* [] Start implementing core widgets
 * [] Widget i18n refinement
 * [] API documentation generation tooling
 * [] cli refinements including initial app
 * [] Migrate from RxJS Observables to ES8+ Observables shim
-* [] TypeScript 2.1 (async/await and additional types)
 * [] Review and refine `dojo/app` in context of recent widget refactor
-
+* [] Finish dgrid 2 proof of concept
+* [] Iteration on `dojo/stores` and addition of REST and IndexedDB stores, and data transformation APIs
+* [] Finish first full version of `dojo/stores`, decide on next steps towards beta (Do we need to refactor or make major changes to align with Dojo 2?)
 
 # Milestone 2016.11
 
