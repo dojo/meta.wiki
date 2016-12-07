@@ -1,36 +1,39 @@
 # Milestone Post-Beta
 
-* [ ] Finish dgrid
 * [ ] Finish `dojo/dataviz`
+* [ ] Finish `dojo/dgrid2`
 
 # Milestone 2017.01
 
-* [ ] Continue implementing core widgets
-* [ ] Finish `dojo/stores` beta
-* [ ] API documentation generation tooling
+* [ ] `dojo/app` scene management alpha
+* [ ] `dojo/cli` `test` command
+* [ ] `dojo/components` continue implementing core widgets
+* [ ] `dojo/stores` beta
+* [ ] API documentation generation alpha
 * [ ] TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
-* [ ] `dojo/app` scene management
 
 # Milestone 2016.12
 
-* [ ] Continue widget API refinements
-* [ ] Start implementing core widgets
-* [ ] Widget i18n refinement
-* [ ] API documentation generation tooling
-* [ ] cli refinements including initial app
-* [ ] Migrate from RxJS Observables to ES8+ Observables shim
-* [ ] Review and refine `dojo/app` in context of recent widget refactor
-* [ ] Finish dgrid 2 proof of concept
-* [ ] Iteration on `dojo/stores` and addition of REST and IndexedDB stores, and data transformation APIs
-* [ ] Finish first full version of `dojo/stores`, decide on next steps towards beta (Do we need to refactor or make major changes to align with Dojo 2?)
+* [ ] `dojo/app` review in context of recent widget refactor
+* [ ] `dojo/cli` bug fixes
+* [ ] `dojo/components` start implementing core widgets
+* [ ] `dojo/core` migrate from RxJS Observables to ES8+ Observables shim
+* [ ] `dojo/dgrid2` POC
+* [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
+* [ ] `dojo/stores` alpha, and decide on next steps towards beta
+* [ ] `dojo/widgets` continue widget API refinements
+* [ ] `dojo/widgets` i18n alpha
+* [ ] Scene management POC
+* [ ] Widget CSS POC
+* [ ] API documentation generation POC
 
 # Milestone 2016.11
 
 * [x] Major refactor of `dojo/widgets` to implement widget base classes, refine APIs, improve state, etc.
-* [x] Initial delivery of a11y
+* [x] a11y POC
 * [x] Additional i18n functionality (localisation of dates, times, numbers, etc.)
 * [x] Further development of Monster Cards Example application
-* [x] Further delivery of build tooling
+* [x] Further delivery of build tooling (`cli version`)
 * [x] Significant cleanup to use @types and typings
 * [x] Add ES8 features into `dojo/shim` (`padLeft/padRight`, `global`, `Object.values/Object.entries`)
 * [x] Split streams from `dojo/core` into new `dojo/streams` package
