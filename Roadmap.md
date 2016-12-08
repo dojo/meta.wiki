@@ -9,6 +9,7 @@
 * [ ] `dojo/cli` `test` command
 * [ ] `dojo/components` continue implementing core widgets
 * [ ] `dojo/stores` beta
+* [ ] `dojo/compose` round of refinements
 * [ ] API documentation generation alpha
 * [ ] TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
 
