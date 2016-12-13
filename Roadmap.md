@@ -19,7 +19,7 @@
 * [ ] `dojo/app` Scene management POC
 * [ ] `dojo/cli` bug fixes
 * [ ] `dojo/components` start implementing core widgets
-* [ ] `dojo/core` migrate from RxJS Observables to ES8+ Observables shim
+* [x] `dojo/shim` migrate from RxJS Observables to [ES8+ Observables shim](https://github.com/dojo/shim/issues/59)
 * [ ] `dojo/dgrid2` POC
 * [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
 * [ ] `dojo/stores` alpha, and decide on next steps towards beta
@@ -27,6 +27,7 @@
 * [ ] `dojo/widgets` i18n alpha
 * [ ] `dojo/widgets` Widget CSS POC
 * [ ] API documentation generation POC
+* [x] [Upgrade packages and type strictness to support TypeScript 2.1](https://github.com/dojo/meta/issues/124)
 * [ ] Start TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
 
 # Milestone 2016.11
