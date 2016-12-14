@@ -1,7 +1,7 @@
 # Milestone Post-Beta
 
 * [ ] Finish `dojo/dataviz`
-* [ ] Finish `dojo/dgrid2`
+* [ ] Finish `dgrid 2`
 
 # Milestone 2017.01
 
