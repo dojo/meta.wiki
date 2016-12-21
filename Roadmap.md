@@ -3,13 +3,18 @@
 * [ ] Finish `dojo/dataviz`
 * [ ] Finish `dgrid 2`
 
+# Milestone 2017.02
+
+* [ ] `dojo/stores` beta
+
 # Milestone 2017.01
 
 * [ ] `dojo/app` scene management alpha
 * [ ] `dojo/cli` `test` command
 * [ ] `dojo/components` continue implementing core widgets
 * [ ] `dojo/compose` round of refinements
-* [ ] `dojo/stores` beta
+* [ ] `dojo/stores` alpha, and decide on next steps towards beta
+* [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
 * [ ] API documentation generation alpha
 * [ ] Finish TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
 
@@ -20,15 +25,13 @@
 * [ ] `dojo/cli` bug fixes
 * [ ] `dojo/components` start implementing core widgets
 * [x] `dojo/shim` migrate from RxJS Observables to [ES8+ Observables shim](https://github.com/dojo/shim/issues/59)
-* [ ] `dgrid 2` POC
-* [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
-* [ ] `dojo/stores` alpha, and decide on next steps towards beta
+* [x] `dgrid 2` POC
 * [ ] `dojo/widgets` continue widget API refinements
 * [ ] `dojo/widgets` i18n alpha
 * [ ] `dojo/widgets` Widget CSS POC
-* [ ] API documentation generation POC
+* [x] API documentation generation POC
 * [x] [Upgrade packages and type strictness to support TypeScript 2.1](https://github.com/dojo/meta/issues/124)
-* [ ] Start TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
+* [x] Start TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
 
 # Milestone 2016.11
 
