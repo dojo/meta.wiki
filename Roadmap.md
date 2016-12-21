@@ -25,6 +25,7 @@
 * [ ] `dojo/cli` bug fixes
 * [ ] `dojo/components` start implementing core widgets
 * [x] `dojo/shim` migrate from RxJS Observables to [ES8+ Observables shim](https://github.com/dojo/shim/issues/59)
+* [x] `dojo/stores` [materialize API](https://github.com/dojo/stores/pull/73)
 * [x] `dgrid 2` POC
 * [ ] `dojo/widgets` continue widget API refinements
 * [ ] `dojo/widgets` i18n alpha
