@@ -5,31 +5,30 @@
 
 # Milestone 2017.02
 
+* [ ] `dojo/app` scene management alpha
 * [ ] `dojo/stores` beta
 
 # Milestone 2017.01
 
-* [ ] `dojo/app` scene management alpha
+* [ ] `dojo/app` review in context of recent widget refactor
+* [ ] `dojo/app` Scene management POC
 * [ ] `dojo/cli` `test` command
-* [ ] `dojo/components` continue implementing core widgets
+* [ ] `dojo/components` [implement core widgets](https://github.com/dojo/widgets/issues/2)
 * [ ] `dojo/compose` round of refinements
 * [ ] `dojo/stores` alpha, and decide on next steps towards beta
 * [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
+* [ ] `dojo/widgets` Widget CSS POC
 * [ ] API documentation generation alpha
 * [ ] Finish TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
 
 # Milestone 2016.12
 
-* [ ] `dojo/app` review in context of recent widget refactor
-* [ ] `dojo/app` Scene management POC
-* [ ] `dojo/cli` bug fixes
-* [ ] `dojo/components` start implementing core widgets
+* [x] `dojo/cli` bug fixes
 * [x] `dojo/shim` migrate from RxJS Observables to [ES8+ Observables shim](https://github.com/dojo/shim/issues/59)
 * [x] `dojo/stores` [materialize API](https://github.com/dojo/stores/pull/73)
 * [x] `dgrid 2` POC
-* [ ] `dojo/widgets` continue widget API refinements
-* [ ] `dojo/widgets` i18n alpha
-* [ ] `dojo/widgets` Widget CSS POC
+* [x] `dojo/widgets` continue widget API refinements ([split `d` into `v` and `w`](https://github.com/dojo/widgets/issues/162), [implement factory registry](https://github.com/dojo/widgets/issues/165), [improved widget binding](https://github.com/dojo/widgets/issues/168) )
+* [x] `dojo/widgets` [i18n alpha](https://github.com/dojo/widgets/commit/dbcaf7b0ccdb092d55da087ba51c07a30bea8499)
 * [x] API documentation generation POC
 * [x] [Upgrade packages and type strictness to support TypeScript 2.1](https://github.com/dojo/meta/issues/124)
 * [x] Start TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
