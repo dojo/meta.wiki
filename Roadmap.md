@@ -21,6 +21,7 @@
 * [ ] `dojo/widgets` Widget CSS POC
 * [ ] `dojo/widgets` Refine approach to widgets and properties
 * [ ] API documentation generation alpha
+* [ ] [Switch to using @scoped packages](https://github.com/dojo/meta/issues/129) (feasible with dropping bower support
 * [ ] Finish [TypeScript 2.1 updates](https://github.com/dojo/meta/issues/111) ([async/await refactor of APIs](https://github.com/dojo/meta/issues/70), support additional/partial types)
 
 # Milestone 2016.12
