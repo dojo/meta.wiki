@@ -1,12 +1,14 @@
 # Milestone Post-Beta
 
 * [ ] Finish `dojo/dataviz`
-* [ ] Finish `dgrid 2`
+* [ ] Finish `dGrid2`
 
 # Milestone 2017.02
 
 * [ ] `dojo/app` scene management alpha
+* [ ] `dGrid2` alpha
 * [ ] `dojo/stores` beta
+* [ ] `dojo/widget-core` state management beta
 
 # Milestone 2017.01
 
@@ -14,12 +16,14 @@
 * [ ] `dojo/app` App state container POC
 * [ ] `dojo/app` Scene management POC
 * [ ] `dojo/cli` `test` command
-* [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/85)
 * [ ] `dojo/compose` round of refinements
+* [ ] `dGrid2` POC refinements
 * [ ] `dojo/stores` alpha, and decide on next steps towards beta
 * [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
-* [ ] `dojo/widget-core` Widget CSS POC
+* [ ] `dojo/widget-core` Widget CSS alpha
 * [ ] `dojo/widget-core` Refine approach to widgets and properties
+* [ ] `dojo/widget-core` state management alpha
+* [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/85)
 * [ ] API documentation generation alpha
 * [ ] [Switch to using @scoped packages](https://github.com/dojo/meta/issues/129) (feasible with dropping bower support
 * [ ] Finish [TypeScript 2.1 updates](https://github.com/dojo/meta/issues/111) ([async/await refactor of APIs](https://github.com/dojo/meta/issues/70), support additional/partial types)
