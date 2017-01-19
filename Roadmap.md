@@ -9,6 +9,7 @@
 
 # Milestone 2017.02
 
+* [ ] `dojo/app` App state container POC
 * [ ] `dojo/app` scene management POC / alpha
 * [ ] `dgrid` 2 alpha
 * [ ] `dojo/stores` beta
@@ -20,7 +21,6 @@
 # Milestone 2017.01
 
 * [ ] `dojo/app` review in context of recent widget refactor
-* [ ] `dojo/app` App state container POC
 * [ ] `dojo/cli` `test` command
 * [ ] `dojo/compose` round of refinements
 * [ ] `dgrid` 2 POC refinements
