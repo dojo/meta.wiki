@@ -13,6 +13,8 @@
 * [ ] `dgrid` 2 alpha
 * [ ] `dojo/stores` beta
 * [ ] `dojo/widget-core` state management beta
+* [ ] `dojo/widget-core` Widget css beta
+* [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/85)
 * [ ] API documentation generation alpha
 
 # Milestone 2017.01
@@ -25,9 +27,8 @@
 * [ ] `dojo/stores` alpha, and decide on next steps towards beta
 * [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
 * [ ] `dojo/widget-core` Widget CSS alpha
-* [ ] `dojo/widget-core` Refine approach to widgets and properties
+* [x] `dojo/widget-core` Refine approach to widgets and properties
 * [ ] `dojo/widget-core` state management alpha
-* [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/85)
 * [ ] API documentation generation alpha
 * [x] [Switch to using @scoped packages](https://github.com/dojo/meta/issues/129) (feasible with dropping bower support
 * [ ] Finish [TypeScript 2.1 updates](https://github.com/dojo/meta/issues/111) ([async/await refactor of APIs](https://github.com/dojo/meta/issues/70), support additional/partial types)
