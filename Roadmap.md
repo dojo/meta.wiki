@@ -1,12 +1,12 @@
 # Milestone Post-Beta
 
 * [ ] Finish `dojo/dataviz`
-* [ ] Finish `dGrid2`
+* [ ] Finish `dgrid` 2
 
 # Milestone 2017.02
 
 * [ ] `dojo/app` scene management alpha
-* [ ] `dGrid2` alpha
+* [ ] `dgrid` 2 alpha
 * [ ] `dojo/stores` beta
 * [ ] `dojo/widget-core` state management beta
 
@@ -17,7 +17,7 @@
 * [ ] `dojo/app` Scene management POC
 * [ ] `dojo/cli` `test` command
 * [ ] `dojo/compose` round of refinements
-* [ ] `dGrid2` POC refinements
+* [ ] `dgrid` 2 POC refinements
 * [ ] `dojo/stores` alpha, and decide on next steps towards beta
 * [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
 * [ ] `dojo/widget-core` Widget CSS alpha
@@ -33,7 +33,7 @@
 * [x] `dojo/cli` bug fixes
 * [x] `dojo/shim` migrate from RxJS Observables to [ES8+ Observables shim](https://github.com/dojo/shim/issues/59)
 * [x] `dojo/stores` [materialize API](https://github.com/dojo/stores/pull/73)
-* [x] `dgrid 2` POC
+* [x] `dgrid` 2 POC
 * [x] `dojo/widgets` continue widget API refinements ([split `d` into `v` and `w`](https://github.com/dojo/widgets/issues/162), [implement factory registry](https://github.com/dojo/widgets/issues/165), [improved widget binding](https://github.com/dojo/widgets/issues/168) )
 * [x] `dojo/widgets` [i18n alpha](https://github.com/dojo/widgets/commit/dbcaf7b0ccdb092d55da087ba51c07a30bea8499)
 * [x] API documentation generation POC
