@@ -3,9 +3,13 @@
 * [ ] Finish `dojo/dataviz`
 * [ ] Finish `dgrid` 2
 
+# Milestone 2017.03
+
+* [ ] `dojo/app` scene management beta
+
 # Milestone 2017.02
 
-* [ ] `dojo/app` scene management alpha
+* [ ] `dojo/app` scene management POC / alpha
 * [ ] `dgrid` 2 alpha
 * [ ] `dojo/stores` beta
 * [ ] `dojo/widget-core` state management beta
@@ -14,7 +18,6 @@
 
 * [ ] `dojo/app` review in context of recent widget refactor
 * [ ] `dojo/app` App state container POC
-* [ ] `dojo/app` Scene management POC
 * [ ] `dojo/cli` `test` command
 * [ ] `dojo/compose` round of refinements
 * [ ] `dgrid` 2 POC refinements
