@@ -21,7 +21,7 @@
 
 # Milestone 2017.01
 
-* [ ] `dojo/cli` `test` command
+* [x] `dojo/cli` [`test` command](https://github.com/dojo/cli-test-intern/pull/1)
 * [ ] `dojo/compose` round of refinements
 * [ ] `dgrid 2` POC refinements
 * [ ] `dojo/stores` alpha, and decide on next steps towards beta
