@@ -6,14 +6,14 @@
 # Milestone 2017.03
 
 * [ ] `dojo/app` scene management beta
+* [ ] `dojo/app` review in context of recent widget refactor
 
 # Milestone 2017.02
 
-* [ ] `dojo/app` review in context of recent widget refactor
-* [ ] `dojo/app` App state container POC
-* [ ] `dojo/app` scene management POC / alpha
 * [ ] `dgrid 2` alpha
+* [ ] `dojo/app` scene management POC / alpha
 * [ ] `dojo/stores` beta
+* [ ] `dojo/widget-core` Container POC
 * [ ] `dojo/widget-core` state management beta
 * [ ] `dojo/widget-core` Widget css beta
 * [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/85)
@@ -22,7 +22,7 @@
 # Milestone 2017.01
 
 * [x] `dojo/cli` [`test` command](https://github.com/dojo/cli-test-intern/pull/1)
-* [ ] `dojo/compose` round of refinements
+* [ ] `dojo/compose` round of refinements (perhaps with TypeScript 2.2 changes?)
 * [ ] `dgrid 2` POC refinements
 * [ ] `dojo/stores` alpha, and decide on next steps towards beta
 * [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
@@ -30,7 +30,7 @@
 * [x] `dojo/widget-core` Refine approach to widgets and properties
 * [ ] `dojo/widget-core` state management alpha
 * [x] [Switch to using @scoped packages](https://github.com/dojo/meta/issues/129) (feasible with dropping bower support
-* [ ] Finish [TypeScript 2.1 updates](https://github.com/dojo/meta/issues/111) ([async/await refactor of APIs](https://github.com/dojo/meta/issues/70), support additional/partial types)
+* [x] Finish remaining [TypeScript 2.1 updates](https://github.com/dojo/meta/issues/111) ([async/await refactor of APIs](https://github.com/dojo/meta/issues/70), support additional/partial types)
 
 # Milestone 2016.12
 
