@@ -25,7 +25,7 @@
 * [ ] `dojo/compose` Round of refinements (perhaps with TypeScript 2.2 changes?)
 * [ ] `dgrid 2` POC refinements
 * [ ] `dojo/stores` Alpha, and decide on next steps towards beta
-* [ ] `dojo/stores` Addition of REST and IndexedDB stores, and data transformation APIs
+* [ ] `dojo/stores` Addition of [REST](https://github.com/dojo/stores/issues/47) and [IndexedDB stores](https://github.com/dojo/stores/issues/45), and [data transformation APIs](https://github.com/dojo/stores/issues/7)
 * [ ] `dojo/widget-core` Widget CSS alpha
 * [x] `dojo/widget-core` Refine approach to widgets and properties
 * [ ] `dojo/widget-core` State management alpha
