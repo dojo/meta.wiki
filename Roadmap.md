@@ -23,7 +23,7 @@
 
 * [x] `dojo/cli` [`test` command](https://github.com/dojo/cli-test-intern/pull/1)
 * [ ] `dojo/compose` Round of refinements (perhaps with TypeScript 2.2 changes?)
-* [ ] `dgrid 2` POC refinements
+* [x] `dgrid 2` POC refinements
 * [ ] `dojo/stores` Alpha, and decide on next steps towards beta
 * [ ] `dojo/stores` Addition of [REST](https://github.com/dojo/stores/issues/47) and [IndexedDB stores](https://github.com/dojo/stores/issues/45), and [data transformation APIs](https://github.com/dojo/stores/issues/7)
 * [ ] `dojo/widget-core` Widget CSS alpha
