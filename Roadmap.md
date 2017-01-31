@@ -5,40 +5,40 @@
 
 # Milestone 2017.03
 
-* [ ] `dojo/app` scene management beta
-* [ ] `dojo/app` review in context of recent widget refactor
+* [ ] `dojo/app` Scene management beta
+* [ ] `dojo/app` Review in context of recent widget refactor
 
 # Milestone 2017.02
 
-* [ ] `dgrid 2` alpha
-* [ ] `dojo/app` scene management POC / alpha
-* [ ] `dojo/stores` beta
+* [ ] `dgrid 2` Alpha
+* [ ] `dojo/app` Scene management POC / alpha
+* [ ] `dojo/stores` Beta
 * [ ] `dojo/widget-core` Container POC
-* [ ] `dojo/widget-core` state management beta
-* [ ] `dojo/widget-core` Widget css beta
+* [ ] `dojo/widget-core` State management beta
+* [ ] `dojo/widget-core` Widget CSS beta
 * [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/85)
 * [ ] API documentation generation alpha
 
 # Milestone 2017.01
 
 * [x] `dojo/cli` [`test` command](https://github.com/dojo/cli-test-intern/pull/1)
-* [ ] `dojo/compose` round of refinements (perhaps with TypeScript 2.2 changes?)
+* [ ] `dojo/compose` Round of refinements (perhaps with TypeScript 2.2 changes?)
 * [ ] `dgrid 2` POC refinements
-* [ ] `dojo/stores` alpha, and decide on next steps towards beta
-* [ ] `dojo/stores` addition of REST and IndexedDB stores, and data transformation APIs
+* [ ] `dojo/stores` Alpha, and decide on next steps towards beta
+* [ ] `dojo/stores` Addition of REST and IndexedDB stores, and data transformation APIs
 * [ ] `dojo/widget-core` Widget CSS alpha
 * [x] `dojo/widget-core` Refine approach to widgets and properties
-* [ ] `dojo/widget-core` state management alpha
+* [ ] `dojo/widget-core` State management alpha
 * [x] [Switch to using @scoped packages](https://github.com/dojo/meta/issues/129) (feasible with dropping bower support
 * [x] Finish remaining [TypeScript 2.1 updates](https://github.com/dojo/meta/issues/111) ([async/await refactor of APIs](https://github.com/dojo/meta/issues/70), support additional/partial types)
 
 # Milestone 2016.12
 
-* [x] `dojo/cli` bug fixes
-* [x] `dojo/shim` migrate from RxJS Observables to [ES8+ Observables shim](https://github.com/dojo/shim/issues/59)
-* [x] `dojo/stores` [materialize API](https://github.com/dojo/stores/pull/73)
+* [x] `dojo/cli` Bug fixes
+* [x] `dojo/shim` Migrate from RxJS Observables to [ES8+ Observables shim](https://github.com/dojo/shim/issues/59)
+* [x] `dojo/stores` [Materialize API](https://github.com/dojo/stores/pull/73)
 * [x] `dgrid 2` POC
-* [x] `dojo/widgets` continue widget API refinements ([split `d` into `v` and `w`](https://github.com/dojo/widgets/issues/162), [implement factory registry](https://github.com/dojo/widgets/issues/165), [improved widget binding](https://github.com/dojo/widgets/issues/168) )
+* [x] `dojo/widgets` Continue widget API refinements ([split `d` into `v` and `w`](https://github.com/dojo/widgets/issues/162), [implement factory registry](https://github.com/dojo/widgets/issues/165), [improved widget binding](https://github.com/dojo/widgets/issues/168) )
 * [x] `dojo/widgets` [i18n alpha](https://github.com/dojo/widgets/commit/dbcaf7b0ccdb092d55da087ba51c07a30bea8499)
 * [x] API documentation generation POC
 * [x] [Upgrade packages and type strictness to support TypeScript 2.1](https://github.com/dojo/meta/issues/124)
