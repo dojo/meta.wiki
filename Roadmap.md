@@ -12,8 +12,11 @@
 
 * [ ] `dgrid 2` Alpha
 * [ ] `dojo/app` Scene management POC / alpha
+* [ ] `dojo/compose` Round of refinements (perhaps with TypeScript 2.2 changes?)
+* [ ] `dojo/stores` Addition of [REST](https://github.com/dojo/stores/issues/47) and [IndexedDB stores](https://github.com/dojo/stores/issues/45), and [data transformation APIs](https://github.com/dojo/stores/issues/7)
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/widget-core` Container POC
+* [ ] `dojo/widget-core` State management alpha
 * [ ] `dojo/widget-core` State management beta
 * [ ] `dojo/widget-core` Widget CSS beta
 * [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/85)
@@ -22,13 +25,11 @@
 # Milestone 2017.01
 
 * [x] `dojo/cli` [`test` command](https://github.com/dojo/cli-test-intern/pull/1)
-* [ ] `dojo/compose` Round of refinements (perhaps with TypeScript 2.2 changes?)
 * [x] `dgrid 2` POC refinements
-* [ ] `dojo/stores` Alpha, and decide on next steps towards beta
-* [ ] `dojo/stores` Addition of [REST](https://github.com/dojo/stores/issues/47) and [IndexedDB stores](https://github.com/dojo/stores/issues/45), and [data transformation APIs](https://github.com/dojo/stores/issues/7)
-* [ ] `dojo/widget-core` Widget CSS alpha
+* [x] `dojo/stores` Alpha, and decide on next steps towards beta
+* [x] `dojo/stores` Addition of [IndexedDB stores](https://github.com/dojo/stores/issues/45), and [data transformation APIs](https://github.com/dojo/stores/issues/7)
+* [x] `dojo/widget-core` Widget CSS alpha
 * [x] `dojo/widget-core` Refine approach to widgets and properties
-* [ ] `dojo/widget-core` State management alpha
 * [x] [Switch to using @scoped packages](https://github.com/dojo/meta/issues/129) (feasible with dropping bower support
 * [x] Finish remaining [TypeScript 2.1 updates](https://github.com/dojo/meta/issues/111) ([async/await refactor of APIs](https://github.com/dojo/meta/issues/70), support additional/partial types)
 
