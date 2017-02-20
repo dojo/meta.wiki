@@ -7,6 +7,11 @@
 * [ ] `dojo/app` beta
 * [ ] `dojo/dgrid` beta
 
+# Milestone 2017.04
+
+* [ ] `dojo/dataviz` Alpha
+* [ ] `dojo/dgrid` Beta
+
 # Milestone 2017.03
 
 * [ ] `dojo/app` Scene management beta
