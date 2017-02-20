@@ -1,17 +1,47 @@
-# Milestone Post-Beta
+# Milestone Beta 3
 
-* [ ] Finish `dojo/dataviz`
-* [ ] Finish `dgrid 2`
+* [ ] `dojo/dataviz` beta
+
+# Milestone Beta 2
+
+* [ ] `dojo/app` beta
+* [ ] `dojo/dgrid` beta
 
 # Milestone 2017.03
 
 * [ ] `dojo/app` Scene management beta
+* [ ] `dojo/app` Scene management POC / alpha
 * [ ] `dojo/app` Review in context of recent widget refactor
+* [ ] `dojo/dgrid` Alpha
+* [ ] `dojo/widgets` More widgets TODO
+
+# Milestone Beta 1
+
+The following packages will be considered beta at the time of the Beta 1 release:
+
+* `dojo/cli`
+* `dojo/core`
+* `dojo/has`
+* `dojo/i18n`
+* `dojo/loader`
+* `dojo/routing`
+* `dojo/stores` ?
+* `dojo/shim`
+* `dojo/widget-core`
+
+Within the `dojo/widgets` package, the following widgets are considered beta for the beta 1 release:
+
+* TODO
+* TODO
+
+The following major features are considered beta for this milestone:
+
+* TODO
+* TODO
+* TODO
 
 # Milestone 2017.02
 
-* [ ] `dgrid 2` Alpha
-* [ ] `dojo/app` Scene management POC / alpha
 * [ ] `dojo/compose` Round of refinements (perhaps with TypeScript 2.2 changes?)
 * [ ] `dojo/stores` Addition of [REST](https://github.com/dojo/stores/issues/47) and [IndexedDB stores](https://github.com/dojo/stores/issues/45), and [data transformation APIs](https://github.com/dojo/stores/issues/7)
 * [ ] `dojo/stores` Beta
@@ -20,7 +50,7 @@
 * [ ] `dojo/widget-core` State management beta
 * [ ] `dojo/widget-core` Widget CSS beta
 * [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/85)
-* [ ] API documentation generation alpha
+* [x] API documentation generation alpha
 
 # Milestone 2017.01
 
