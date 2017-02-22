@@ -12,14 +12,15 @@
 
 # Milestone 2017.04
 
+* [ ] `dojo/app` Beta
 * [ ] `dojo/dataviz` Alpha
 * [ ] `dojo/dgrid` Beta
 * [ ] `dojo/stores` Beta
 
 # Milestone 2017.03
 
-* [ ] `dojo/app` Scene management beta
-* [ ] `dojo/app` Scene management POC / alpha
+* [ ] `dojo/app` Scene management alpha
+* [ ] `dojo/app` Controller alpha
 * [ ] `dojo/app` Review in context of recent widget refactor
 * [ ] `dojo/dgrid` Alpha
 * [ ] `dojo/widget-core` Non-widget state management Beta
