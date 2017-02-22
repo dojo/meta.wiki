@@ -7,6 +7,7 @@
 * [ ] `dojo/app` Beta
 * [ ] `dojo/dgrid` Beta
 * [ ] `dojo/stores` Beta
+* [ ] `dojo/widget-core` Non-widget state management in beta
 * [ ] `dojo/widgets` Additional widgets in beta
 
 # Milestone 2017.04
@@ -21,6 +22,7 @@
 * [ ] `dojo/app` Scene management POC / alpha
 * [ ] `dojo/app` Review in context of recent widget refactor
 * [ ] `dojo/dgrid` Alpha
+* [ ] `dojo/widget-core` Non-widget state management Beta
 * [ ] `dojo/widgets` More widgets TODO
 
 # Milestone Beta 1
@@ -51,9 +53,6 @@ The following major features are considered beta for this milestone:
 
 * [ ] `dojo/compose` Round of refinements (perhaps with TypeScript 2.2 changes?)
 * [ ] `dojo/stores` Addition of [REST](https://github.com/dojo/stores/issues/47) and [IndexedDB stores](https://github.com/dojo/stores/issues/45), and [data transformation APIs](https://github.com/dojo/stores/issues/7)
-* [ ] `dojo/widget-core` Container POC
-* [ ] `dojo/widget-core` State management alpha
-* [ ] `dojo/widget-core` State management beta
 * [x] `dojo/widget-core` Widget CSS beta
 * [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/23)
 * [x] Major refactor across packages to leverage TypeScript 2.2 mixin and composition support with Classes
