@@ -54,7 +54,7 @@ The following major features are considered beta for this milestone:
 * [ ] `dojo/widget-core` State management alpha
 * [ ] `dojo/widget-core` State management beta
 * [ ] `dojo/widget-core` Widget CSS beta
-* [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/85)
+* [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/23)
 * [x] API documentation generation alpha
 
 # Milestone 2017.01
