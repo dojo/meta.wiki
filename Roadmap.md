@@ -56,6 +56,7 @@ The following major features are considered beta for this milestone:
 * [ ] `dojo/widget-core` State management beta
 * [x] `dojo/widget-core` Widget CSS beta
 * [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/23)
+* [x] Major refactor across packages to leverage TypeScript 2.2 mixin and composition support with Classes
 * [x] API documentation generation alpha
 
 # Milestone 2017.01
