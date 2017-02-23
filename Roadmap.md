@@ -9,6 +9,7 @@
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/widget-core` Non-widget state management in beta
 * [ ] `dojo/widgets` Additional widgets in beta
+* [ ] `dojo/widgets` Default themes
 
 # Milestone 2017.04
 
