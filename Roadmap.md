@@ -55,7 +55,11 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] `dojo/cli-build` [upgrade from webpack 1 to 2](https://github.com/dojo/cli-build/pull/67)
 * [x] `dojo/core` [update request API to match fetch](https://github.com/dojo/core/issues/253)
 * [x] `dojo/compose` Refinements for TypeScript 2.2 Classes
-* [x] `dojo/dgrid` [Cell](https://github.com/dojo/dgrid/pull/6)
+* [ ] `dojo/dgrid` Alpha feature development
+	[Cell](https://github.com/dojo/dgrid/pull/6)
+	[DataProviders](https://github.com/dojo/dgrid/issues/4)
+	[HeaderCell](https://github.com/dojo/dgrid/pull/8)
+	[Row](https://github.com/dojo/dgrid/pull/7)
 * [x] `dojo/examples` Update [ToDoMVC](https://github.com/dojo/examples/pull/185) and [ToDoMVC-kitchensink](https://github.com/dojo/examples/pull/190) example implementations to leverage TS 2.2 Classes and widget-core refactor
 * [x] `dojo/i18n` Multiple stability and performance improvements for i18n and cldr-data
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
