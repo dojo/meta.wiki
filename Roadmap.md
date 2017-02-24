@@ -60,8 +60,15 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] `dojo/widget-core` Widget CSS beta
 * [x] `dojo/widget-core` Numerous issues to stabilize and refine API, leverage decorators, improve theming and virtual DOM handling
 * [x] `dojo/widgets` Add new widgets
-	* [x] [SlidePanel](https://github.com/dojo/widgets/issues/2)
+	* [ ] [AccordionPanel](https://github.com/dojo/widgets/issues/14)
+	* [ ] [Button](https://github.com/dojo/widgets/pull/30)
+	* [ ] [ComboBox](https://github.com/dojo/widgets/pull/40)
 	* [x] [Dialog](https://github.com/dojo/widgets/issues/3)
+	* [ ] [Radio](https://github.com/dojo/widgets/pull/34)
+	* [x] [SlidePanel](https://github.com/dojo/widgets/issues/2)
+	* [ ] [TextInput](https://github.com/dojo/widgets/pull/32)
+	* [ ] [Textarea](https://github.com/dojo/widgets/pull/33)
+	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
 * [x] `grunt-dojo2` [Add TypeDoc task for API documentation generation](https://github.com/dojo/grunt-dojo2/pull/103)
 * [x] Major refactor across packages to leverage TypeScript 2.2 classes
 	* [x] [dojo/routing](https://github.com/dojo/routing/issues/69)
