@@ -56,7 +56,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] `dojo/core` [update request API to match fetch](https://github.com/dojo/core/issues/253)
 * [x] `dojo/compose` Refinements for TypeScript 2.2 Classes
 * [ ] `dojo/dgrid` Alpha feature development
-	* [ ] [Cell](https://github.com/dojo/dgrid/pull/6)
+	* [x] [Cell](https://github.com/dojo/dgrid/pull/6)
 	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
 	* [ ] [HeaderCell](https://github.com/dojo/dgrid/pull/8)
 	* [ ] [Row](https://github.com/dojo/dgrid/pull/7)
