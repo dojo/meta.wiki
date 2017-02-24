@@ -43,11 +43,11 @@ The following packages will be considered beta at the time of the Beta 1 release
 
 Within the `dojo/widgets` package, the following widgets are considered beta for the beta 1 release:
 
-* Accordion
-* Dialog
-* Form (and various form field controls)
-* SlidePanel
-* TitlePanel
+* [ ] Accordion
+* [x] Dialog
+* [ ] Form (and various form field controls)
+* [x] SlidePanel
+* [ ] TitlePanel
 
 # Milestone 2017.02
 
