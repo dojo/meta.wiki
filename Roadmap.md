@@ -7,6 +7,7 @@
 * [ ] `dojo/app` Beta
 * [ ] `dojo/dgrid` Beta
 * [ ] `dojo/stores` Beta
+* [ ] `dojo/streams` Beta
 * [ ] `dojo/widget-core` Non-widget state management in beta
 * [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/widgets` Default themes
@@ -17,6 +18,7 @@
 * [ ] `dojo/dataviz` Alpha
 * [ ] `dojo/dgrid` Beta
 * [ ] `dojo/stores` Beta
+* [ ] `dojo/streams` [Update to latest WHATWG spec draft](https://github.com/dojo/streams/issues/2)
 
 # Milestone 2017.03
 
