@@ -40,14 +40,12 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [ ] `dojo/routing`
 * [ ] `dojo/shim`
 * [ ] `dojo/widget-core`
-
-Within the `dojo/widgets` package, the following widgets are considered beta for the beta 1 release:
-
-* [ ] Accordion
-* [x] Dialog
-* [ ] Form (and various form field controls)
-* [x] SlidePanel
-* [ ] TitlePanel
+* [ ] `dojo/widgets` (subset of final widget set)
+	* [ ] Accordion
+	* [x] Dialog
+	* [ ] Form (and various form field controls)
+	* [x] SlidePanel
+	* [ ] TitlePanel
 
 # Milestone 2017.02
 
