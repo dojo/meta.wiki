@@ -32,14 +32,14 @@
 
 The following packages will be considered beta at the time of the Beta 1 release:
 
-* `dojo/cli`
-* `dojo/core`
-* `dojo/has`
-* `dojo/i18n`
-* `dojo/loader`
-* `dojo/routing`
-* `dojo/shim`
-* `dojo/widget-core`
+* [ ] `dojo/cli`
+* [ ] `dojo/core`
+* [ ] `dojo/has`
+* [ ] `dojo/i18n`
+* [ ] `dojo/loader`
+* [ ] `dojo/routing`
+* [ ] `dojo/shim`
+* [ ] `dojo/widget-core`
 
 Within the `dojo/widgets` package, the following widgets are considered beta for the beta 1 release:
 
