@@ -58,10 +58,7 @@ Within the `dojo/widgets` package, the following widgets are considered beta for
 * [x] `dojo/dgrid` [Cell](https://github.com/dojo/dgrid/pull/6)
 * [x] `dojo/examples` Update [ToDoMVC](https://github.com/dojo/examples/pull/185) and [ToDoMVC-kitchensink](https://github.com/dojo/examples/pull/190) example implementations to leverage TS 2.2 Classes and widget-core refactor
 * [x] `dojo/i18n` Multiple stability and performance improvements for i18n and cldr-data
-* [ ] `dojo/stores` Add new APIs
-	* [ ] [REST](https://github.com/dojo/stores/issues/47)
-	* [ ] [IndexedDB stores](https://github.com/dojo/stores/issues/45)
-	* [ ] [data transformation APIs](https://github.com/dojo/stores/issues/7)
+* [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
 * [x] `dojo/widget-core` Widget CSS beta
 * [x] `dojo/widget-core` Numerous issues to stabilize and refine API, leverage decorators, improve theming and virtual DOM handling
 * [x] `dojo/widgets` Add new widgets
