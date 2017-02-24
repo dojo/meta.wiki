@@ -21,11 +21,12 @@
 # Milestone 2017.03
 
 * [ ] `dojo/app` Scene management alpha
-* [ ] `dojo/app` Controller alpha
-* [ ] `dojo/app` Review in context of recent widget refactor
+* [ ] `dojo/app` State controller alpha
+* [ ] `dojo/app` Review in context of recent widget-core refactor
 * [ ] `dojo/dgrid` Alpha
+* [ ] `dojo/store` Add additional APIs
 * [ ] `dojo/widget-core` Non-widget state management Beta
-* [ ] `dojo/widgets` More widgets TODO
+* [ ] `dojo/widgets` Add additional widgets
 
 # Milestone Beta 1
 
@@ -48,20 +49,30 @@ Within the `dojo/widgets` package, the following widgets are considered beta for
 * SlidePanel
 * TitlePanel
 
-The following major features are considered beta for this milestone:
-
-* TODO
-* TODO
-* TODO
-
 # Milestone 2017.02
 
-* [ ] `dojo/compose` Round of refinements (perhaps with TypeScript 2.2 changes?)
-* [ ] `dojo/stores` Addition of [REST](https://github.com/dojo/stores/issues/47) and [IndexedDB stores](https://github.com/dojo/stores/issues/45), and [data transformation APIs](https://github.com/dojo/stores/issues/7)
+* [x] `dojo/cli` [eject command](https://github.com/dojo/cli/issues/44)
+* [x] `dojo/cli-build` [upgrade from webpack 1 to 2](https://github.com/dojo/cli-build/pull/67)
+* [x] `dojo/core` [update request API to match fetch](https://github.com/dojo/core/issues/253)
+* [x] `dojo/compose` Refinements for TypeScript 2.2 Classes
+* [x] `dojo/dgrid` [Cell](https://github.com/dojo/dgrid/pull/6)
+* [x] `dojo/examples` Update [ToDoMVC](https://github.com/dojo/examples/pull/185) and [ToDoMVC-kitchensink](https://github.com/dojo/examples/pull/190) example implementations to leverage TS 2.2 Classes and widget-core refactor
+* [x] `dojo/i18n` Multiple stability and performance improvements for i18n and cldr-data
+* [ ] `dojo/stores` Add new APIs
+	* [ ] [REST](https://github.com/dojo/stores/issues/47)
+	* [ ] [IndexedDB stores](https://github.com/dojo/stores/issues/45)
+	* [ ] [data transformation APIs](https://github.com/dojo/stores/issues/7)
 * [x] `dojo/widget-core` Widget CSS beta
-* [ ] `dojo/widgets` [implement core widgets](https://github.com/dojo/widgets/issues/23)
-* [x] Major refactor across packages to leverage TypeScript 2.2 mixin and composition support with Classes
-* [x] API documentation generation alpha
+* [x] `dojo/widget-core` Numerous issues to stabilize and refine API, leverage decorators, improve theming and virtual DOM handling
+* [x] `dojo/widgets` Add new widgets
+	* [x] [SlidePanel](https://github.com/dojo/widgets/issues/2)
+	* [x] [Dialog](https://github.com/dojo/widgets/issues/3)
+* [x] `grunt-dojo2` [Add TypeDoc task for API documentation generation](https://github.com/dojo/grunt-dojo2/pull/103)
+* [x] Major refactor across packages to leverage TypeScript 2.2 classes
+	* [x] [dojo/routing](https://github.com/dojo/routing/issues/69)
+	* [x] [dojo/stores](https://github.com/dojo/stores/pull/109)
+	* [x] [dojo/widget-core](https://github.com/dojo/widget-core/pull/326)
+	* [x] [dojo/widgets](https://github.com/dojo/widgets/pull/28)
 
 # Milestone 2017.01
 
