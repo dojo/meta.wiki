@@ -26,9 +26,21 @@
 * [ ] `dojo/app` State controller alpha
 * [ ] `dojo/app` Review in context of recent widget-core refactor
 * [ ] `dojo/dgrid` Alpha
-* [ ] `dojo/store` Add additional APIs
+	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
+	* [ ] [Headers/Footers](https://github.com/dojo/dgrid/issues/11)
+	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
+	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
+* [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
+* [ ] `dojo/stores` Add additional APIs
 * [ ] `dojo/widget-core` Non-widget state management Beta
 * [ ] `dojo/widgets` Add additional widgets
+	* [ ] [AccordionPanel](https://github.com/dojo/widgets/issues/14)
+	* [ ] [Button](https://github.com/dojo/widgets/pull/30)
+	* [ ] [ComboBox](https://github.com/dojo/widgets/pull/40)
+	* [ ] [Radio](https://github.com/dojo/widgets/pull/34)
+	* [ ] [TextInput](https://github.com/dojo/widgets/pull/32)
+	* [ ] [Textarea](https://github.com/dojo/widgets/pull/33)
+	* [ ] [TitlePanel](https://github.com/dojo/widgets/pull/26)
 
 # Milestone Beta 1
 
@@ -59,24 +71,15 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] `dojo/compose` Refinements for TypeScript 2.2 Classes
 * [ ] `dojo/dgrid` Alpha feature development
 	* [x] [Cell](https://github.com/dojo/dgrid/pull/6)
-	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
 	* [ ] [HeaderCell](https://github.com/dojo/dgrid/pull/8)
 	* [ ] [Row](https://github.com/dojo/dgrid/pull/7)
 * [x] `dojo/examples` Update [ToDoMVC](https://github.com/dojo/examples/pull/185) and [ToDoMVC-kitchensink](https://github.com/dojo/examples/pull/190) example implementations to leverage TS 2.2 Classes and widget-core refactor
 * [x] `dojo/i18n` Multiple stability and performance improvements for i18n and cldr-data
-* [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
 * [x] `dojo/widget-core` Widget CSS beta
 * [x] `dojo/widget-core` Numerous issues to stabilize and refine API, leverage decorators, improve theming and virtual DOM handling
 * [x] `dojo/widgets` Add new widgets
-	* [ ] [AccordionPanel](https://github.com/dojo/widgets/issues/14)
-	* [ ] [Button](https://github.com/dojo/widgets/pull/30)
-	* [ ] [ComboBox](https://github.com/dojo/widgets/pull/40)
 	* [x] [Dialog](https://github.com/dojo/widgets/issues/3)
-	* [ ] [Radio](https://github.com/dojo/widgets/pull/34)
 	* [x] [SlidePanel](https://github.com/dojo/widgets/issues/2)
-	* [ ] [TextInput](https://github.com/dojo/widgets/pull/32)
-	* [ ] [Textarea](https://github.com/dojo/widgets/pull/33)
-	* [ ] [TitlePanel](https://github.com/dojo/widgets/pull/26)
 * [x] `grunt-dojo2` [Add TypeDoc task for API documentation generation](https://github.com/dojo/grunt-dojo2/pull/103)
 * [x] Major refactor across packages to leverage TypeScript 2.2 classes
 	* [x] [dojo/routing](https://github.com/dojo/routing/issues/69)
