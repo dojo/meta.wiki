@@ -57,13 +57,16 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [ ] `dojo/shim`
 * [ ] `dojo/widget-core`
 * [ ] `dojo/widgets` (subset of final widget set)
-	* [ ] AccordionPanel
+	* [ ] AccordionPane
 	* [ ] Button
+	* [ ] Calendar
 	* [ ] ComboBox
 	* [x] Dialog
 	* [ ] Form (and various form field controls)
-	* [x] SlidePanel
-	* [ ] TitlePanel
+	* [ ] Radio Checkbox
+	* [x] SlidePane
+	* [ ] TextArea
+	* [ ] TitlePane
 
 # Milestone 2017.02
 
