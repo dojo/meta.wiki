@@ -35,6 +35,7 @@
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
 * [ ] `dojo/stores` Add additional APIs
 * [ ] `dojo/widget-core` Non-widget state management Beta
+* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Add additional widgets
 	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
 	* [ ] [Button](https://github.com/dojo/widgets/pull/30)
