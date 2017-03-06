@@ -53,9 +53,9 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [ ] `dojo/core`
 * [ ] `dojo/has`
 * [ ] `dojo/i18n`
-* [ ] `dojo/loader`
+* [x] `dojo/loader`
 * [ ] `dojo/routing`
-* [ ] `dojo/shim`
+* [x] `dojo/shim`
 * [ ] `dojo/widget-core`
 * [ ] `dojo/widgets` (subset of final widget set)
 	* [ ] AccordionPane
