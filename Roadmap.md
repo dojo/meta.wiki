@@ -51,7 +51,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 
 * [ ] `dojo/cli`
 * [ ] `dojo/core`
-* [ ] `dojo/has`
+* [x] `dojo/has`
 * [ ] `dojo/i18n`
 * [x] `dojo/loader`
 * [ ] `dojo/routing`
