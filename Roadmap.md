@@ -40,9 +40,9 @@
 	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
 	* [ ] [Button](https://github.com/dojo/widgets/pull/30)
 	* [ ] [ComboBox](https://github.com/dojo/widgets/pull/40)
-	* [ ] [Radio](https://github.com/dojo/widgets/pull/34)
-	* [ ] [TextInput](https://github.com/dojo/widgets/pull/32)
-	* [ ] [Textarea](https://github.com/dojo/widgets/pull/33)
+	* [x] [Radio](https://github.com/dojo/widgets/pull/34)
+	* [x] [TextInput](https://github.com/dojo/widgets/pull/32)
+	* [x] [Textarea](https://github.com/dojo/widgets/pull/33)
 	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
 
 # Milestone Beta 1
@@ -64,9 +64,10 @@ The following packages will be considered beta at the time of the Beta 1 release
 	* [ ] ComboBox
 	* [x] Dialog
 	* [ ] Form (and various form field controls)
-	* [ ] Radio Checkbox
+	* [x] Radio Checkbox
 	* [x] SlidePane
-	* [ ] TextArea
+	* [x] TextInput
+	* [x] TextArea
 	* [ ] TitlePane
 
 # Milestone 2017.02
