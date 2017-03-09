@@ -39,6 +39,7 @@
 * [ ] `dojo/widgets` Add additional widgets
 	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
 	* [ ] [Button](https://github.com/dojo/widgets/pull/30)
+	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [ComboBox](https://github.com/dojo/widgets/pull/40)
 	* [x] [Radio](https://github.com/dojo/widgets/pull/34)
 	* [x] [TextInput](https://github.com/dojo/widgets/pull/32)
@@ -60,11 +61,11 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [ ] `dojo/widgets` (subset of final widget set)
 	* [ ] AccordionPane
 	* [ ] Button
-	* [ ] Calendar
 	* [ ] ComboBox
 	* [x] Dialog
 	* [ ] Form (and various form field controls)
 	* [x] Radio Checkbox
+	* [ ] Range Slider
 	* [x] SlidePane
 	* [x] TextInput
 	* [x] TextArea
