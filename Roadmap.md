@@ -41,7 +41,6 @@
 	* [x] [Button](https://github.com/dojo/widgets/pull/30)
 	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [ComboBox](https://github.com/dojo/widgets/pull/40)
-	* [ ] [Icon](https://github.com/dojo/widgets/issues/54)
 	* [x] [Radio](https://github.com/dojo/widgets/pull/34)
 	* [x] [Range Slider](https://github.com/dojo/widgets/issues/4)
 	* [x] [TextInput](https://github.com/dojo/widgets/pull/32)
@@ -64,7 +63,6 @@ The following packages will be considered beta at the time of the Beta 1 release
 	* [x] Button
 	* [ ] ComboBox
 	* [x] Dialog
-	* [ ] Icon
 	* [ ] Form (and various form field controls)
 	* [x] Radio Checkbox
 	* [x] Range Slider
