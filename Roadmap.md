@@ -38,11 +38,12 @@
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Add additional widgets
 	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
-	* [ ] [Button](https://github.com/dojo/widgets/pull/30)
+	* [x] [Button](https://github.com/dojo/widgets/pull/30)
 	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [ComboBox](https://github.com/dojo/widgets/pull/40)
 	* [ ] [Icon](https://github.com/dojo/widgets/issues/54)
 	* [x] [Radio](https://github.com/dojo/widgets/pull/34)
+	* [x] [Range Slider](https://github.com/dojo/widgets/issues/4)
 	* [x] [TextInput](https://github.com/dojo/widgets/pull/32)
 	* [x] [Textarea](https://github.com/dojo/widgets/pull/33)
 	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
@@ -60,14 +61,13 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] `dojo/shim`
 * [ ] `dojo/widget-core`
 * [ ] `dojo/widgets` (subset of final widget set)
-	* [ ] AccordionPane
-	* [ ] Button
+	* [x] Button
 	* [ ] ComboBox
 	* [x] Dialog
 	* [ ] Icon
 	* [ ] Form (and various form field controls)
 	* [x] Radio Checkbox
-	* [ ] Range Slider
+	* [x] Range Slider
 	* [x] SlidePane
 	* [x] TextInput
 	* [x] TextArea
