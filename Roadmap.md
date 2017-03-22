@@ -63,7 +63,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 	* [x] TextInput
 	* [x] TextArea
 	* [ ] TitlePane
-        * [ ] Select
+	* [ ] Select
 
 # Milestone 2017.02
 
