@@ -12,7 +12,7 @@
 * [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/widgets` Default themes
 
-# Milestone 2017.04
+# Milestone 2017.05
 
 * [ ] `dojo/app` Beta
 * [ ] `dojo/dataviz` Alpha
@@ -20,7 +20,7 @@
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` [Update to latest WHATWG spec draft](https://github.com/dojo/streams/issues/2)
 
-# Milestone 2017.03
+# Milestone 2017.04
 
 * [ ] `dojo/app` Scene management alpha
 * [ ] `dojo/app` State controller alpha
@@ -38,38 +38,32 @@
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Add additional widgets
 	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
-	* [x] [Button](https://github.com/dojo/widgets/pull/30)
 	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [ComboBox](https://github.com/dojo/widgets/pull/40)
-	* [x] [Radio](https://github.com/dojo/widgets/pull/34)
-	* [x] [Range Slider](https://github.com/dojo/widgets/issues/4)
-	* [x] [TextInput](https://github.com/dojo/widgets/pull/32)
-	* [x] [Textarea](https://github.com/dojo/widgets/pull/33)
-	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
 
 # Milestone Beta 1
 
 The following packages will be considered beta at the time of the Beta 1 release:
 
 * [ ] `dojo/cli`
-* [ ] `dojo/core`
+* [x] `dojo/core`
 * [x] `dojo/has`
-* [ ] `dojo/i18n`
+* [x] `dojo/i18n`
 * [x] `dojo/loader`
-* [ ] `dojo/routing`
+* [x] `dojo/routing`
 * [x] `dojo/shim`
-* [ ] `dojo/widget-core`
+* [x] `dojo/widget-core`
 * [ ] `dojo/widgets` (subset of final widget set)
 	* [x] Button
-	* [ ] ComboBox
+	* [x] ComboBox
 	* [x] Dialog
-	* [ ] Form (and various form field controls)
 	* [x] Radio Checkbox
 	* [x] Range Slider
 	* [x] SlidePane
 	* [x] TextInput
 	* [x] TextArea
 	* [ ] TitlePane
+        * [ ] Select
 
 # Milestone 2017.02
 
