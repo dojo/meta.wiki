@@ -4,13 +4,13 @@
 
 # Milestone Beta 2
 
-* [ ] `dojo/app` Beta
-* [ ] `dojo/dgrid` Beta
+* [ ] `dojo/app` Beta (limited functionality)
+* [ ] `dojo/dgrid` Beta (limited functionality)
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` Beta
 * [ ] `dojo/widget-core` Non-widget state management in beta
 * [ ] `dojo/widgets` Additional widgets in beta
-* [ ] `dojo/widgets` Default themes
+* [ ] `dojo/widgets` Default theme(s)
 
 # Milestone 2017.05
 
@@ -23,7 +23,7 @@
 # Milestone 2017.04
 
 * [ ] `dojo/app` Scene management alpha
-* [ ] `dojo/app` State controller alpha
+* [ ] `dojo/widget-core` state 'widgets' alpha
 * [ ] `dojo/app` Review in context of recent widget-core refactor
 * [ ] `dojo/dgrid` Alpha
 	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
@@ -34,12 +34,13 @@
 	* [ ] [Row](https://github.com/dojo/dgrid/pull/7)
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
 * [ ] `dojo/stores` Add additional APIs
-* [ ] `dojo/widget-core` Non-widget state management Beta
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Add additional widgets
 	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
 	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
-	* [ ] [ComboBox](https://github.com/dojo/widgets/pull/40)
+	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
+	* [ ] [TabPane](https://github.com/dojo/widgets/issues/61)
+	* [ ] [Switch](https://github.com/dojo/widgets/issues/81)
 
 # Milestone Beta 1
 
