@@ -1,11 +1,20 @@
 # Milestone Beta 3
 
+* [ ] `dojo/app` Beta (additional functionality)
 * [ ] `dojo/dataviz` Beta
+* [ ] `dojo/widgets` Additional widgets in beta
+* [ ] `dojo/dgrid` Beta (additional functionality)
+
+# Milestone 2017.06
+
+* [ ] `dojo/app` Beta
+* [ ] `dojo/dgrid` Beta
 
 # Milestone Beta 2
 
-* [ ] `dojo/app` Beta (limited functionality)
-* [ ] `dojo/dgrid` Beta (limited functionality)
+* [ ] `dojo/app` Beta (base functionality)
+* [ ] `dojo/dataviz` Alpha
+* [ ] `dojo/dgrid` Beta (base functionality)
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` Beta
 * [ ] `dojo/widget-core` Non-widget state management in beta
@@ -14,9 +23,6 @@
 
 # Milestone 2017.05
 
-* [ ] `dojo/app` Beta
-* [ ] `dojo/dataviz` Alpha
-* [ ] `dojo/dgrid` Beta
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` [Update to latest WHATWG spec draft](https://github.com/dojo/streams/issues/2)
 
