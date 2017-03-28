@@ -65,7 +65,7 @@
 	* [x] TextInput
 	* [x] TextArea
 
-# Milestone Beta 1
+# Milestone Beta 1 ✅
 
 The following packages will be considered beta at the time of the Beta 1 release:
 
@@ -83,7 +83,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] `dojo/shim`
 * [x] `dojo/widget-core`
 
-# Milestone 2017.02
+# Milestone 2017.02 ✅
 
 * [x] `dojo/cli` [eject command](https://github.com/dojo/cli/issues/44)
 * [x] `dojo/cli-build` [upgrade from webpack 1 to 2](https://github.com/dojo/cli-build/pull/67)
@@ -105,7 +105,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 	* [x] [dojo/widget-core](https://github.com/dojo/widget-core/pull/326)
 	* [x] [dojo/widgets](https://github.com/dojo/widgets/pull/28)
 
-# Milestone 2017.01
+# Milestone 2017.01 ✅
 
 * [x] `dojo/cli` [`test` command](https://github.com/dojo/cli-test-intern/pull/1)
 * [x] `dgrid 2` POC refinements
@@ -116,7 +116,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] [Switch to using @scoped packages](https://github.com/dojo/meta/issues/129) (feasible with dropping bower support
 * [x] Finish remaining [TypeScript 2.1 updates](https://github.com/dojo/meta/issues/111) ([async/await refactor of APIs](https://github.com/dojo/meta/issues/70), support additional/partial types)
 
-# Milestone 2016.12
+# Milestone 2016.12 ✅
 
 * [x] `dojo/cli` Bug fixes
 * [x] `dojo/shim` Migrate from RxJS Observables to [ES8+ Observables shim](https://github.com/dojo/shim/issues/59)
@@ -128,7 +128,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] [Upgrade packages and type strictness to support TypeScript 2.1](https://github.com/dojo/meta/issues/124)
 * [x] Start TypeScript 2.1 updates (async/await refactor of APIs, support additional/partial types)
 
-# Milestone 2016.11
+# Milestone 2016.11 ✅
 
 * [x] `dojo/cli` Further delivery of build tooling (`cli version`)
 * [x] `dojo/examples` Further development of Monster Cards Example application
@@ -139,7 +139,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] a11y POC
 * [x] Significant cleanup to use @types and typings
 
-# Milestone 2016.10
+# Milestone 2016.10 ✅
 
 * [x] `dojo/app` Integration of `dojo-app` with `dojo-routing`
 * [x] `dojo/app` More feature rich declarative application markup
@@ -159,7 +159,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] Migrate to native Promises when available
 * [x] Complete migration to TypeScript 2.0, including strict null checks, no implicit `this` and usage of `readonly`
 
-# ~Milestone 2016.09~
+# Milestone 2016.09 ✅ 
 
 * [x] `dojo/cli` Updates to tooling and packaging making it easier to ship packages
 * [x] `dojo/compose` Improvements to class system
