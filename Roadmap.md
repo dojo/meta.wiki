@@ -28,9 +28,9 @@
 
 # Milestone 2017.04
 
+* [ ] `dojo/app` Review in context of recent widget-core refactor
 * [ ] `dojo/app` Scene management alpha
 * [ ] `dojo/widget-core` state 'widgets' alpha
-* [ ] `dojo/app` Review in context of recent widget-core refactor
 * [ ] `dojo/dgrid` Alpha
 	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
 	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
@@ -45,22 +45,17 @@
 	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
 	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
-	* [ ] [TabPane](https://github.com/dojo/widgets/issues/61)
 	* [ ] [Switch](https://github.com/dojo/widgets/issues/81)
+	* [ ] [Select](https://github.com/dojo/widgets/issues/59)
+	* [ ] [TabPane](https://github.com/dojo/widgets/issues/61)
+	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
+        * [ ] [Split out themes](https://github.com/dojo/widgets/issues/51)
+        * [ ] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
+        * [ ] [Publish individual widgets](https://github.com/dojo/widgets/issues/63)
 
-# Milestone Beta 1
+# Milestone 2017.03
 
-The following packages will be considered beta at the time of the Beta 1 release:
-
-* [ ] `dojo/cli`
-* [x] `dojo/core`
-* [x] `dojo/has`
-* [x] `dojo/i18n`
-* [x] `dojo/loader`
-* [x] `dojo/routing`
-* [x] `dojo/shim`
-* [x] `dojo/widget-core`
-* [ ] `dojo/widgets` (subset of final widget set)
+* [x] `dojo/widgets` (subset of final widget set)
 	* [x] Button
 	* [x] ComboBox
 	* [x] Dialog
@@ -69,8 +64,24 @@ The following packages will be considered beta at the time of the Beta 1 release
 	* [x] SlidePane
 	* [x] TextInput
 	* [x] TextArea
-	* [ ] TitlePane
-	* [ ] Select
+
+# Milestone Beta 1
+
+The following packages will be considered beta at the time of the Beta 1 release:
+
+* [x] `dojo/cli`
+    * [x] `dojo/cli-build`
+    * [x] `dojo/cli-create-app`
+    * [x] `dojo/cli-test-intern`
+* [x] `dojo/compose`
+* [x] `dojo/core`
+* [x] `dojo/has`
+* [x] `dojo/i18n`
+* [x] `dojo/interfaces`
+* [x] `dojo/loader`
+* [x] `dojo/routing`
+* [x] `dojo/shim`
+* [x] `dojo/widget-core`
 
 # Milestone 2017.02
 
