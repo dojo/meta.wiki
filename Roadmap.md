@@ -159,7 +159,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] Migrate to native Promises when available
 * [x] Complete migration to TypeScript 2.0, including strict null checks, no implicit `this` and usage of `readonly`
 
-# Milestone 2016.09
+# ~Milestone 2016.09~
 
 * [x] `dojo/cli` Updates to tooling and packaging making it easier to ship packages
 * [x] `dojo/compose` Improvements to class system
