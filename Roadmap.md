@@ -49,9 +49,9 @@
 	* [ ] [Select](https://github.com/dojo/widgets/issues/59)
 	* [ ] [TabPane](https://github.com/dojo/widgets/issues/61)
 	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
-        * [ ] [Split out themes](https://github.com/dojo/widgets/issues/51)
-        * [ ] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
-        * [ ] [Publish individual widgets](https://github.com/dojo/widgets/issues/63)
+	* [ ] [Split out themes](https://github.com/dojo/widgets/issues/51)
+	* [ ] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
+	* [ ] [Publish individual widgets](https://github.com/dojo/widgets/issues/63)
 
 # Milestone 2017.03
 
