@@ -2,8 +2,10 @@
 
 * [ ] `dojo/app` Beta (additional functionality)
 * [ ] `dojo/dataviz` Beta
-* [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/dgrid` Beta (additional functionality)
+* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
+* [ ] `dojo/widgets` Additional widgets in beta
+* [ ] `dojo/widgets` Additional theme(s)
 
 # Milestone 2017.06
 
@@ -17,53 +19,58 @@
 * [ ] `dojo/dgrid` Beta (base functionality)
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` Beta
-* [ ] `dojo/widget-core` Non-widget state management in beta
 * [ ] `dojo/widgets` Additional widgets in beta
-* [ ] `dojo/widgets` Default theme(s)
+* [ ] `dojo/widgets` Default theme
 
 # Milestone 2017.05
 
+* [ ] `dojo/app` Scene management alpha
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` [Update to latest WHATWG spec draft](https://github.com/dojo/streams/issues/2)
+* [ ] `dojo/widgets` Add additional widgets
+	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
+	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
+	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
+	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
+	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
 
 # Milestone 2017.04
 
 * [ ] `dojo/app` Review in context of recent widget-core refactor
-* [ ] `dojo/app` Scene management alpha
-* [ ] `dojo/widget-core` state 'widgets' alpha
 * [ ] `dojo/dgrid` Alpha
 	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
 	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
-	* [ ] [HeaderCell](https://github.com/dojo/dgrid/pull/8)
-	* [ ] [Headers/Footers](https://github.com/dojo/dgrid/issues/11)
+	* [x] [HeaderCell](https://github.com/dojo/dgrid/pull/8)
+	* [x] [Headers/Footers](https://github.com/dojo/dgrid/issues/11)
 	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
-	* [ ] [Row](https://github.com/dojo/dgrid/pull/7)
+	* [x] [Row](https://github.com/dojo/dgrid/pull/7)
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
 * [ ] `dojo/stores` Add additional APIs
-* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
-* [ ] `dojo/widgets` Add additional widgets
-	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
-	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
-	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
-	* [ ] [Switch](https://github.com/dojo/widgets/issues/81)
-	* [ ] [Select](https://github.com/dojo/widgets/issues/59)
-	* [ ] [TabPane](https://github.com/dojo/widgets/issues/61)
-	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
-	* [ ] [Split out themes](https://github.com/dojo/widgets/issues/51)
-	* [ ] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
-	* [ ] [Publish individual widgets](https://github.com/dojo/widgets/issues/63)
+* [x] `dojo/widget-core` [State containers](https://github.com/dojo/widget-core/issues/440)
 
-# Milestone 2017.03
+* [ ] `dojo/widgets` Add additional widgets
+	* [x] [Select](https://github.com/dojo/widgets/issues/59)
+	* [ ] [SplitPane](https://github.com/dojo/widgets/issues/110)
+	* [x] [Switch](https://github.com/dojo/widgets/issues/110)
+	* [x] [TabPane](https://github.com/dojo/widgets/issues/61)
+	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
+	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
+	* [x] [Split out themes](https://github.com/dojo/widgets/issues/51)
+	* [ ] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
+
+# Milestone 2017.03 ✅
 
 * [x] `dojo/widgets` (subset of final widget set)
-	* [x] Button
-	* [x] ComboBox
-	* [x] Dialog
-	* [x] Radio Checkbox
-	* [x] Range Slider
-	* [x] SlidePane
-	* [x] TextInput
-	* [x] TextArea
+        * [x] Button
+        * [x] CheckBox
+        * [x] ComboBox
+        * [x] Dialog
+        * [x] Label
+        * [x] Radio
+        * [x] SlidePane
+        * [x] Slider
+        * [x] TextArea
+        * [x] TextInput
 
 # Milestone Beta 1 ✅
 
