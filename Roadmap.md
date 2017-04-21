@@ -61,16 +61,16 @@
 # Milestone 2017.03 ✅
 
 * [x] `dojo/widgets` (subset of final widget set)
-        * [x] Button
-        * [x] CheckBox
-        * [x] ComboBox
-        * [x] Dialog
-        * [x] Label
-        * [x] Radio
-        * [x] SlidePane
-        * [x] Slider
-        * [x] TextArea
-        * [x] TextInput
+	* [x] Button
+	* [x] CheckBox
+	* [x] ComboBox
+	* [x] Dialog
+	* [x] Label
+	* [x] Radio
+	* [x] SlidePane
+	* [x] Slider
+	* [x] TextArea
+	* [x] TextInput
 
 # Milestone Beta 1 ✅
 
