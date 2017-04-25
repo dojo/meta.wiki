@@ -1,7 +1,7 @@
 # Milestone Beta 3
 
-* [ ] `dojo/app` Beta (additional functionality)
-* [ ] `dojo/dataviz` Beta
+* [ ] `dojo/app` Beta (base functionality)
+* [ ] `dojo/dataviz` Beta (limited number of charts)
 * [ ] `dojo/dgrid` Beta (additional functionality)
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Additional widgets in beta
@@ -9,26 +9,23 @@
 
 # Milestone 2017.06
 
-* [ ] `dojo/app` Beta
+* [ ] `dojo/app` Beta (base functionality)
 * [ ] `dojo/dgrid` Beta
 
 # Milestone Beta 2
 
-* [ ] `dojo/app` Beta (base functionality)
-* [ ] `dojo/dataviz` Alpha
 * [ ] `dojo/dgrid` Beta (base functionality)
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` Beta
-* [ ] `dojo/widgets` Additional widgets in beta
+* [ ] `dojo/widgets` Additional widgets
 * [ ] `dojo/widgets` Default theme
 
 # Milestone 2017.05
 
-* [ ] `dojo/app` Scene management alpha
+* [ ] `dojo/app` Architectural blueprint and feature list
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` [Update to latest WHATWG spec draft](https://github.com/dojo/streams/issues/2)
 * [ ] `dojo/widgets` Add additional widgets
-	* [ ] [AccordionPane](https://github.com/dojo/widgets/issues/14)
 	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
 	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
