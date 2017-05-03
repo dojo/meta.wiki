@@ -3,7 +3,6 @@
 * [ ] `dojo/app` Beta (base functionality)
 * [ ] `dojo/dataviz` Beta (limited number of charts)
 * [ ] `dojo/dgrid` Beta (additional functionality)
-* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/widgets` Additional theme(s)
 
@@ -31,6 +30,7 @@
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
 * [ ] `dojo/stores` Add additional APIs
 * [ ] `dojo/streams` [Update to latest WHATWG spec draft](https://github.com/dojo/streams/issues/2)
+* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Add additional widgets
 	* [ ] [SplitPane](https://github.com/dojo/widgets/issues/110)
 	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
@@ -40,6 +40,7 @@
 	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
 	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
+
 
 # Milestone 2017.04 ✅
 
