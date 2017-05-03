@@ -22,38 +22,37 @@
 
 # Milestone 2017.05
 
+* [ ] `dojo/app` Review in context of recent widget-core refactor
 * [ ] `dojo/app` Architectural blueprint and feature list
-* [ ] `dojo/stores` Beta
+* [ ] `dojo/dgrid` Alpha
+	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
+	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
+	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
+* [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
+* [ ] `dojo/stores` Add additional APIs
 * [ ] `dojo/streams` [Update to latest WHATWG spec draft](https://github.com/dojo/streams/issues/2)
 * [ ] `dojo/widgets` Add additional widgets
+	* [ ] [SplitPane](https://github.com/dojo/widgets/issues/110)
+	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
+	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
+	* [ ] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
 	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
 	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
 	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
 
-# Milestone 2017.04
+# Milestone 2017.04 ✅
 
-* [ ] `dojo/app` Review in context of recent widget-core refactor
-* [ ] `dojo/dgrid` Alpha
-	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
-	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
+* [x] `dojo/dgrid` Alpha
 	* [x] [HeaderCell](https://github.com/dojo/dgrid/pull/8)
 	* [x] [Headers/Footers](https://github.com/dojo/dgrid/issues/11)
-	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
 	* [x] [Row](https://github.com/dojo/dgrid/pull/7)
-* [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
-* [ ] `dojo/stores` Add additional APIs
 * [x] `dojo/widget-core` [State containers](https://github.com/dojo/widget-core/issues/440)
-
-* [ ] `dojo/widgets` Add additional widgets
+* [x] `dojo/widgets` Add additional widgets
 	* [x] [Select](https://github.com/dojo/widgets/issues/59)
-	* [ ] [SplitPane](https://github.com/dojo/widgets/issues/110)
 	* [x] [Switch](https://github.com/dojo/widgets/issues/110)
 	* [x] [TabPane](https://github.com/dojo/widgets/issues/61)
-	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
-	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
 	* [x] [Split out themes](https://github.com/dojo/widgets/issues/51)
-	* [ ] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
 
 # Milestone 2017.03 ✅
 
