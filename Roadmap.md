@@ -31,7 +31,6 @@
 	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/47) API
 * [ ] `dojo/stores` Add additional APIs
-* [ ] `dojo/streams` [Update to latest WHATWG spec draft](https://github.com/dojo/streams/issues/2)
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Add additional widgets
 	* [ ] [SplitPane](https://github.com/dojo/widgets/issues/110)
