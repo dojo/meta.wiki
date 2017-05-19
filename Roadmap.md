@@ -8,12 +8,14 @@
 
 # Milestone 2017.06
 
-* [ ] `dojo/app` Beta (base functionality)
-* [ ] `dojo/dgrid` Beta
+* [ ] `dojo/app` Alpha (base functionality)
+* [ ] `dojo/dgrid` Beta (base functionality)
+* [ ] `dojo/widgets` Additional widgets
+	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
 
 # Milestone Beta 2
 
-* [ ] `dojo/dgrid` Beta (base functionality)
+* [ ] `dojo/dgrid` Alpha (base functionality)
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` Beta
 * [ ] `dojo/widgets` Additional widgets
@@ -39,8 +41,6 @@
 	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
 	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
-	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
-
 
 # Milestone 2017.04 ✅
 
