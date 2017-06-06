@@ -6,6 +6,7 @@
 * [ ] `dojo/dgrid` Beta (additional functionality)
 * [ ] `dojo/stores` Beta
 * [ ] `dojo/streams` Beta
+* [ ] `dojo/widget-core` [DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/widgets` Additional theme(s)
 
