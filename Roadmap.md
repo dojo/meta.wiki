@@ -1,8 +1,11 @@
 # Milestone Beta 3
 
 * [ ] `dojo/app` Beta (base functionality)
+* [ ] `dojo/dgrid` Alpha (base functionality)
 * [ ] `dojo/dataviz` Beta (limited number of charts)
 * [ ] `dojo/dgrid` Beta (additional functionality)
+* [ ] `dojo/stores` Beta
+* [ ] `dojo/streams` Beta
 * [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/widgets` Additional theme(s)
 
@@ -28,10 +31,9 @@
 
 # Milestone Beta 2
 
-* [ ] `dojo/dgrid` Alpha (base functionality)
-* [ ] `dojo/stores` Beta
-* [ ] `dojo/streams` Beta
 * [ ] `dojo/widgets` Additional widgets
+       	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
+	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
 * [ ] `dojo/widgets` Default theme
 
 # Milestone 2017.05 ✅
