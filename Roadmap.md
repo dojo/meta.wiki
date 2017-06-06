@@ -33,9 +33,25 @@
 # Milestone Beta 2
 
 * [ ] `dojo/widgets` Additional widgets
+	* [x] Button
+	* [x] CheckBox
+	* [x] ComboBox
+	* [x] Dialog
+	* [x] Label
+	* [x] Radio
+	* [x] [Select](https://github.com/dojo/widgets/issues/59)
+	* [x] SlidePane
+	* [x] Slider
+	* [x] [Switch](https://github.com/dojo/widgets/issues/110)
+	* [x] [TabPane](https://github.com/dojo/widgets/issues/61)
+	* [x] TextArea
+	* [x] TextInput
+	* [x] [SplitPane](https://github.com/dojo/widgets/issues/110)
 	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
 	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
-* [ ] `dojo/widgets` Default theme
+	* [x] [Split out themes](https://github.com/dojo/widgets/issues/51)
+	* [x] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
+	* [ ] Default theme
 
 # Milestone 2017.05 ✅
 
