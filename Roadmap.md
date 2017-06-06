@@ -29,6 +29,7 @@
 	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
 	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
+	* [ ] Default theme
 
 # Milestone Beta 2
 
@@ -52,7 +53,6 @@
 	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
 	* [x] [Split out themes](https://github.com/dojo/widgets/issues/51)
 	* [x] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
-	* [ ] Default theme
 
 # Milestone 2017.05 ✅
 
