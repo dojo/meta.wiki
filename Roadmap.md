@@ -32,7 +32,7 @@
 # Milestone Beta 2
 
 * [ ] `dojo/widgets` Additional widgets
-       	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
+	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
 	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
 * [ ] `dojo/widgets` Default theme
 
