@@ -26,7 +26,7 @@
 	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
 	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
 	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
-	* [ ] [Calendar](https://github.com/dojo/widgets/issues/1)
+	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
 	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
 
@@ -34,6 +34,7 @@
 
 * [ ] `dojo/widgets` Additional widgets
 	* [x] Button
+	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [x] CheckBox
 	* [x] ComboBox
 	* [x] Dialog
