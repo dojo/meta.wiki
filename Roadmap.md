@@ -23,8 +23,8 @@
 * [ ] `dojo/stores` Add additional APIs
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Add additional widgets
-	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
-	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
+	* [x] [TimePicker](https://github.com/dojo/widgets/issues/100)
+	* [x] [TitlePane](https://github.com/dojo/widgets/pull/26)
 	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
 	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
@@ -49,8 +49,8 @@
 	* [x] TextArea
 	* [x] TextInput
 	* [x] [SplitPane](https://github.com/dojo/widgets/issues/110)
-	* [ ] [TimePicker](https://github.com/dojo/widgets/issues/100)
-	* [ ] [TitlePane](https://github.com/dojo/widgets/pull/26)
+	* [x] [TimePicker](https://github.com/dojo/widgets/issues/100)
+	* [x] [TitlePane](https://github.com/dojo/widgets/pull/26)
 	* [x] [Split out themes](https://github.com/dojo/widgets/issues/51)
 	* [x] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
 
