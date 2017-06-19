@@ -11,7 +11,6 @@
 
 # Milestone 2017.07
 
-* [ ] `dojo/widget-core` [Add dimensions and intersection observer support](https://github.com/dojo/widget-core/issues/507)
 * [ ] `dojo/widgets` Refactor to use `meta` for dimensions.
 
 # Milestone 2017.06
@@ -25,7 +24,7 @@
 * [ ] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
 * [ ] `dojo/stores` Add additional APIs
-* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
+* [ ] `dojo/widget-core` [Add dimensions and intersection observer support to `meta`](https://github.com/dojo/widget-core/issues/507)
 * [ ] `dojo/widgets` Add additional widgets
 	* [x] [TimePicker](https://github.com/dojo/widgets/issues/100)
 	* [x] [TitlePane](https://github.com/dojo/widgets/pull/26)
