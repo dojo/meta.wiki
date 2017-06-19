@@ -1,11 +1,10 @@
 # Milestone Beta 3
 
-* [ ] `dojo/app` Beta (base functionality)
+* [ ] `dojo/app` Alpha (base functionality)
 * [ ] `dojo/dgrid` Alpha (base functionality)
-* [ ] `dojo/dataviz` Beta (limited number of charts)
+* [ ] `dojo/dataviz` Alpha (limited number of charts)
 * [ ] `dojo/dgrid` Beta (additional functionality)
 * [ ] `dojo/stores` Beta
-* [ ] `dojo/streams` Beta
 * [ ] `dojo/widget-core` [DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/widgets` Additional theme(s)
