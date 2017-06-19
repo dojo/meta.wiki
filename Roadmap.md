@@ -11,7 +11,10 @@
 
 # Milestone 2017.07
 
-* [ ] `dojo/widgets` Refactor to use `meta` for dimensions.
+* [ ] `dojo/widget-core` [Focus Management](https://github.com/dojo/widget-core/issues/107)
+* [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
+* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
+* [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
 
 # Milestone 2017.06
 
