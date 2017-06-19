@@ -9,6 +9,11 @@
 * [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/widgets` Additional theme(s)
 
+# Milestone 2017.07
+
+* [ ] `dojo/widget-core` [Add dimensions and intersection observer support](https://github.com/dojo/widget-core/issues/507)
+* [ ] `dojo/widgets` Refactor to use `meta` for dimensions.
+
 # Milestone 2017.06
 
 * [ ] `dojo/app` Review in context of recent widget-core refactor
