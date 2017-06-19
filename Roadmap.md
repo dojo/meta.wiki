@@ -24,7 +24,7 @@
 	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
 	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
 	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
-* [ ] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
+* [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
 * [ ] `dojo/stores` Add additional APIs
 * [x] `dojo/widget-core` [Add dimensions and intersection observer support to `meta`](https://github.com/dojo/widget-core/issues/507)
@@ -39,6 +39,7 @@
 
 # Milestone Beta 2
 
+* [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
 * [ ] `dojo/widgets` Additional widgets
 	* [x] Button
 	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
