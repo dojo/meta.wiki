@@ -28,7 +28,6 @@
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
 	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
 	* [ ] Default theme
-
 * [ ] Complete upgrade to TypeScript 2.4
 
 # Milestone Beta 2
