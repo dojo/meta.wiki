@@ -28,7 +28,7 @@
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
 	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
 	* [ ] Default theme
-* [ ] Complete upgrade to TypeScript 2.4
+* [ ] Complete upgrade to TypeScript 2.4 (dynamic `import()` support, further use of weak types, string enums)
 
 # Milestone Beta 2
 
@@ -53,7 +53,7 @@
 	* [x] [TitlePane](https://github.com/dojo/widgets/pull/26)
 	* [x] [Split out themes](https://github.com/dojo/widgets/issues/51)
 	* [x] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
-* [ ] Upgrade to TypeScript 2.4 (dynamic `import()` support, further use of weak types, string enums)
+* [ ] Upgrade to TypeScript 2.4
 
 
 # Milestone 2017.06
