@@ -21,21 +21,7 @@
 * [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
-
-# Milestone 2017.06
-
-* [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
-* [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
-* [ ] `dojo/stores` Add additional APIs
-* [x] `dojo/widget-core` [Add dimensions and intersection observer support to `meta`](https://github.com/dojo/widget-core/issues/507)
-* [ ] `dojo/widgets` Add additional widgets
-	* [x] [TimePicker](https://github.com/dojo/widgets/issues/100)
-	* [x] [TitlePane](https://github.com/dojo/widgets/pull/26)
-	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
-	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
-	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
-	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
-	* [ ] Default theme
+* [ ] Complete upgrade to TypeScript 2.4
 
 # Milestone Beta 2
 
@@ -60,6 +46,24 @@
 	* [x] [TitlePane](https://github.com/dojo/widgets/pull/26)
 	* [x] [Split out themes](https://github.com/dojo/widgets/issues/51)
 	* [x] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
+* [ ] Upgrade to TypeScript 2.4
+
+
+# Milestone 2017.06
+
+* [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
+* [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
+* [ ] `dojo/stores` Add additional APIs
+* [x] `dojo/widget-core` [Add dimensions and intersection observer support to `meta`](https://github.com/dojo/widget-core/issues/507)
+* [ ] `dojo/widgets` Add additional widgets
+	* [x] [TimePicker](https://github.com/dojo/widgets/issues/100)
+	* [x] [TitlePane](https://github.com/dojo/widgets/pull/26)
+	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
+	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
+	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
+	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
+	* [ ] Default theme
+* [x] Initial upgrade to TypeScript 2.4
 
 # Milestone 2017.05 ✅
 
