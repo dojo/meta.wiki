@@ -11,6 +11,12 @@
 
 # Milestone 2017.07
 
+* [ ] `dojo/app` Review in context of recent widget-core refactor
+* [ ] `dojo/app` Architectural blueprint and feature list
+* [ ] `dojo/dgrid` Alpha
+	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
+	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
+	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
 * [ ] `dojo/widget-core` [Focus Management](https://github.com/dojo/widget-core/issues/107)
 * [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
@@ -18,12 +24,6 @@
 
 # Milestone 2017.06
 
-* [ ] `dojo/app` Review in context of recent widget-core refactor
-* [ ] `dojo/app` Architectural blueprint and feature list
-* [ ] `dojo/dgrid` Alpha
-	* [ ] [DataProviders](https://github.com/dojo/dgrid/issues/4)
-	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
-	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
 * [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
 * [ ] `dojo/stores` Add additional APIs
