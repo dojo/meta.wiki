@@ -33,7 +33,9 @@
 # Milestone Beta 2
 
 * [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
-* [ ] `dojo/widgets` Additional widgets
+* [x] `dojo/widget-core`
+	* [x] [Meta](https://github.com/dojo/widget-core/issues/507)
+* [x] `dojo/widgets` Additional widgets
 	* [x] Button
 	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [x] CheckBox
