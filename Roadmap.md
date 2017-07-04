@@ -1,10 +1,14 @@
+# Milestone Beta 4
+
+* [ ] `dojo/app` Beta (base functionality)
+* [ ] `dojo/stores` Beta
+* [ ] `dojo/widgets` Additional widgets in beta
+* [ ] `dojo/widgets` Additional theme(s)
+
 # Milestone Beta 3
 
 * [ ] `dojo/app` Alpha (base functionality)
-* [ ] `dojo/dgrid` Alpha (base functionality)
-* [ ] `dojo/dataviz` Alpha (limited number of charts)
 * [ ] `dojo/dgrid` Beta (additional functionality)
-* [ ] `dojo/stores` Beta
 * [ ] `dojo/widget-core` [DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/widgets` Additional theme(s)
@@ -23,11 +27,11 @@
 * [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
+* [ ] `dojo/widgets` Default theme
 * [ ] `dojo/widgets` Add additional widgets
 	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
 	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
-	* [ ] Default theme
 * [ ] Complete upgrade to TypeScript 2.4 (dynamic `import()` support, further use of weak types, string enums)
 
 # Milestone Beta 2
@@ -35,6 +39,8 @@
 * [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
 * [x] `dojo/widget-core`
 	* [x] [Meta](https://github.com/dojo/widget-core/issues/507)
+* [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
+* [ ] `dojo/widgets` Default theme
 * [x] `dojo/widgets` Additional widgets
 	* [x] Button
 	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
