@@ -65,9 +65,26 @@ On the next push to the repo, Travis CI could complete
 
 ## Setting up on CodeCoverage
 
+This should generally be an automatic process.
+
 ## Integration with ZenHub
+
+Ensure that you have the ZenHub plugin added to your browser and that you are logged into ZenHub.  Then navigate to the [main meta boards](https://github.com/dojo/meta#boards).
+
+Click on the Repos dropdown:
+
+![Repos Button](http://i.imgur.com/Qe91Phs.png)
+
+Scroll to the end and find the _Add a Repo +_ link.  Choose the repository to merge.
 
 ## Adding to `dojo/meta`
 
+You should update the `dojo/meta/README.md` with appropriate information about the package.
+
 ## Publishing to NPM
 
+For publishing to NPM the first time, you should use the following command:
+
+```sh
+$ grunt release --pre-release-tag=<<APPROPRIATE TAG>> --initial --push-back
+```
