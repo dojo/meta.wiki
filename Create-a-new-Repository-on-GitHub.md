@@ -48,9 +48,26 @@ Go into the settings tab and adjust the following settings:
 
 ## Setting up CI
 
+Travis settings are determined by your repo rights and you need admin rights on the repo in question.
+
+* Go to the [Travis Dojo Profile](https://travis-ci.org/profile/dojo) page (if you can't access this, you don't have the proper rights).
+* You will likely have to _Sync account_ to have Travis pick up the newly created repo.
+* Should then be able to toggle the build on for the repo.
+* Select the settings icon to the right of the toggle.
+  * Enable _Build only if .travis.yml is present_
+  * Enable _Limit concurrent jobs_ and set to _1_
+  * Enable _Auto cancel branch builds_
+  * Enable _Auto cancel pull request builds_
+
+On the next push to the repo, Travis CI could complete
+
+**TODO** Add information about Appveyor for NodeJS packages.
+
 ## Setting up on CodeCoverage
 
 ## Integration with ZenHub
+
+## Adding to `dojo/meta`
 
 ## Publishing to NPM
 
