@@ -20,6 +20,8 @@ You should ensure that the new package name is reflected in the following files:
 * `/README.md`
 * `/tests/intern.ts`
 
+Add the appropriate Breowserstack or Saucelabs credentials to `/.travis.yml`.
+
 Once you have edited the `package.json` you should be able to do an `npm install` which should add the appropriate package tooling.  Then `grunt`, `grunt test` and `grunt dist` should work.
 
 ## Adding on GitHub
