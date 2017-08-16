@@ -21,6 +21,11 @@
 	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
 * [ ] `dojo/stores` Add additional APIs
+* [ ] `dojo/widgets` Add additional widgets
+	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
+	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
+	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
+
 
 
 # Milestone Beta 2
@@ -78,10 +83,6 @@
 * [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 * [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
 * [ ] `dojo/widgets` Default theme
-* [ ] `dojo/widgets` Add additional widgets
-	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
-	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
-	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
 * [ ] Complete upgrade to TypeScript 2.4 (dynamic `import()` support, further use of weak types, string enums)
 
 # Milestone 2017.06 ✅
