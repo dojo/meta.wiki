@@ -9,31 +9,41 @@
 
 * [ ] `dojo/app` Alpha (base functionality)
 * [ ] `dojo/dgrid` Beta (additional functionality)
-* [ ] `dojo/widget-core` [DOM abstraction](https://github.com/dojo/widget-core/issues/559)
+* [ ] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
+* [ ] `dojo/widgets` Refactor existing widgets to use `meta` DOM abstraction.
 * [ ] `dojo/widgets` Additional widgets in beta
 * [ ] `dojo/widgets` Additional theme(s)
 
 # Milestone 2017.09
 
-* [ ] `dojo/app` Architectural blueprint and feature list
-* [ ] `dojo/dgrid`
-	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
-	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
 * [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
 * [ ] `dojo/stores` Add additional APIs
+
+# Milestone 2017.08
+
+* [ ] `dojo/app` Architectural blueprint and feature list
+* [x] `dojo/dgrid`
+	* [x] [DataProviders](https://github.com/dojo/dgrid/issues/4)
+	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
+	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
+* [ ] `dojo/widget-core` [Focus Management](https://github.com/dojo/widget-core/issues/107)
+* [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
+* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
+* [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
+* [ ] `dojo/widgets` Default theme
 * [ ] `dojo/widgets` Add additional widgets
 	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
 	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
 	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
-
-
+* [ ] `dojo/widget-core` [Focus Management](https://github.com/dojo/widget-core/issues/107)
+* [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
+* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
 
 # Milestone Beta 2
 
 * [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
 * [x] `dojo/widget-core`
 	* [x] [Meta](https://github.com/dojo/widget-core/issues/507)
-* [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
 * [ ] `dojo/widgets` Default theme
 * [x] `dojo/widgets` Additional widgets
 	* [x] Button
@@ -57,33 +67,11 @@
 	* [x] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
 * [x] Upgrade to TypeScript 2.4
 
-# Milestone 2017.08
-
-* [x] `dojo/app` Review in context of recent widget-core refactor
-* [ ] `dojo/app` Architectural blueprint and feature list
-* [x] `dojo/dgrid`
-	* [x] [DataProviders](https://github.com/dojo/dgrid/issues/4)
-* [ ] `dojo/widget-core` [Focus Management](https://github.com/dojo/widget-core/issues/107)
-* [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
-* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
-* [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
-* [ ] `dojo/widgets` Default theme
-* [ ] `dojo/widgets` Add additional widgets
-	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
-	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
-	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
-* [ ] Complete upgrade to TypeScript 2.4 (dynamic `import()` support, further use of weak types, string enums)
-
 # Milestone 2017.07 ✅
 
-* [ ] `dojo/app` Review in context of recent widget-core refactor
-* [ ] `dojo/app` Architectural blueprint and feature list
-* [ ] `dojo/widget-core` [Focus Management](https://github.com/dojo/widget-core/issues/107)
-* [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
-* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
-* [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
-* [ ] `dojo/widgets` Default theme
-* [ ] Complete upgrade to TypeScript 2.4 (dynamic `import()` support, further use of weak types, string enums)
+* [x] `dojo/app` Review in context of recent widget-core refactor
+* [x] `dojo/widget-core` and `dojo/widgets` A large number of small updates and refinements in preparation for Beta 2
+* [x] Complete upgrade to TypeScript 2.4 (dynamic `import()` support, further use of weak types, string enums)
 
 # Milestone 2017.06 ✅
 
