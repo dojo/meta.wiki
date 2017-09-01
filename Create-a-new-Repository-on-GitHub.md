@@ -83,6 +83,8 @@ Scroll to the end and find the _Add a Repo +_ link.  Choose the repository to me
 
 You should update the `dojo/meta/README.md` with appropriate information about the package.
 
+Also, update the markdown in [GitHub Helpers](./Github-Helpers) wiki page with the repo.
+
 ## Publishing to NPM
 
 For publishing to NPM the first time, you should use the following command:
