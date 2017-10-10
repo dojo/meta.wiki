@@ -9,6 +9,7 @@ If you need to create an issue that effects all repos (e.g. upgrade to TypeScrip
 - [ ] [`dojo/cli-test-intern`](https://github.com/dojo/cli-test-intern)
 - [ ] [`dojo/core`](https://github.com/dojo/core)
 - [ ] [`dojo/dgrid`](https://github.com/dojo/dgrid)
+- [ ] [`dojo/examples`](https://github.com/dojo/examples)
 - [ ] [`dojo/has`](https://github.com/dojo/has)
 - [ ] [`dojo/i18n`](https://github.com/dojo/i18n)
 - [ ] [`dojo/interfaces`](https://github.com/dojo/interfaces)
@@ -26,4 +27,5 @@ If you need to create an issue that effects all repos (e.g. upgrade to TypeScrip
 - [ ] [`dojo/grunt-dojo2-extras`](https://github.com/dojo/grunt-dojo2-extras)
 - [ ] [`dojo/test-extras`](https://github.com/dojo/test-extras)
 - [ ] [`dojo/web-editor`](https://github.com/dojo/web-editor)
+- [ ] [`dojo/webpack-contrib`](https://github.com/dojo/webpack-contrib)
 ```
