@@ -4,6 +4,14 @@ This page explains how to incorporate a custom build of a Dojo 2 package in your
 
 For example, we will want to use a custom build of `@dojo/widget-core` with the `@dojo/widgets` package, but this can be extended to any other package that uses `grunt-dojo2`.
 
+## Make sure you don't do anything silly
+
+If you regularly release packages you might want to just make sure you can't accidentally publish a package if you mistype a command:
+
+```sh
+$ npm logout
+```
+
 ## Create the custom build
 
 In our local clone of the `widget-core` package, we will want to create the build:
