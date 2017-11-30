@@ -1,43 +1,68 @@
-# Milestone Beta 4
+# Release Candidate 1 (Jan 2018)
 
-* [ ] `dojo/app` Beta (base functionality)
-* [ ] `dojo/stores` Beta
-* [ ] `dojo/widgets` Additional widgets in beta
-* [ ] `dojo/widgets` Additional theme(s)
-
-# Milestone Beta 3
-
-* [ ] `dojo/app` Alpha (base functionality)
-* [ ] `dojo/dgrid` Beta (additional functionality)
 * [ ] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
-* [ ] `dojo/widgets` Refactor existing widgets to use `meta` DOM abstraction.
-* [ ] `dojo/widgets` Additional widgets in beta
-* [ ] `dojo/widgets` Additional theme(s)
+* [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
+* [ ] More end developer tooling improvements
+* [ ] `dojo/devtool` A development tool for Dojo 2 (Chrome and Firefox)
+* [ ] `dojo/diagnostics` A diagnostic API for debugging Dojo 2 applications
+* [ ] Migrate to TypeScript 2.7
+
+# Beta 5 (Dec 2017)
+
+* [ ] `dojo/cli-build-webpack` Re-architecture of the build system
+* [ ] `dojo/widget-core` Improvements to using Custom Elements/Web Components
+* [ ] `dojo/widget-core` More performance/memory improvements
+* [ ] `dojo/widgets` Additional widgets:
+  * [ ] `Toolbar`
+* [ ] `dojo/examples` Usage of new `dojo/stores` API examples
+* [ ] Improvements to tooling around theme creation
+* [ ] Migrate to TypeScript 2.6
+
+# Beta 4 (Nov 2017)
+
+* [X] `dojo/widget-core` [Integrated virtual DOM](https://github.com/dojo/widget-core/pull/728)
+* [X] `dojo/widget-core` Changes to classes
+* [X] `dojo/widget-core` [Widget lifecycle changes](https://github.com/dojo/widget-core/pull/771)
+* [X] `dojo/widget-core` [Deferred widget properties](https://github.com/dojo/widget-core/pull/736)
+* [X] `dojo/widget-core` [Web Animations meta](https://github.com/dojo/widget-core/pull/713)
+* [X] `dojo/widget-core` [Improvements to Custom Elements/Web Components](https://github.com/dojo/widget-core/pull/744)
+* [X] `dojo/widget-core` Changes to allowed `ProjectorMixin` root return
+* [X] `dojo/widget-core` [Performance/memory improvements](https://github.com/dojo/widget-core/pull/761)
+* [X] `dojo/widgets` :sparkles: New Widgets :sparkles:
+  * [X] [`AccordionPane`](https://github.com/dojo/widgets/issues/14)
+  * [X] [`Tooltip`](https://github.com/dojo/widgets/issues/92)
+  * [X] [`Listbox`](https://github.com/dojo/widgets/pull/312)
+* [X] `dojo/widgets` Various standardization improvements
+* [X] `dojo/stores` [New state container API](https://github.com/dojo/stores/pull/137)
+* [X] `dojo/shim` [Changes to the way shims and polyfills are managed](https://github.com/dojo/shim/pull/114)
+* [X] `dojo/routing` [Mulitple outlets](https://github.com/dojo/routing/pull/110)
+* [X] Down-level emitting Iterators
+* [X] Importing of `tslib`
+* [X] [Migrate to Intern 4 for testing](https://github.com/dojo/meta/issues/192)
+
+# Beta 3 (Oct 2017)
+
+* [X] `dojo/widgets` Refactor existing widgets to use `meta` DOM abstraction.
+* [X] `dojo/widgets` Migrate tests to use `test/extras`
+* [X] `dojo/widget-core` [Migrate from `WidgetRegistry` to `Registry`](https://github.com/dojo/widget-core/pull/667)
+* [X] `dojo/widget-core` [Migrate away from global registry](https://github.com/dojo/widget-core/pull/668)
+* [X] `dojo/widget-core` [Better invalidation strategy](https://github.com/dojo/widget-core/pull/692)
+* [X] `dojo/widget-core` [Add `Matches` meta provider](https://github.com/dojo/widget-core/pull/638)
+* [X] `dojo/widget-core` [Add `Drag` meta provider](https://github.com/dojo/widget-core/pull/637)
+* [X] `dojo/widget-core` [Add `IntersectionOberserver` meta provider](https://github.com/dojo/widget-core/pull/696)
 
 # Milestone 2017.09
 
-* [ ] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
-* [ ] `dojo/stores` Add additional APIs
+* [X] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
 
 # Milestone 2017.08
 
-* [ ] `dojo/app` Architectural blueprint and feature list
 * [x] `dojo/dgrid`
 	* [x] [DataProviders](https://github.com/dojo/dgrid/issues/4)
-	* [ ] [Editing](https://github.com/dojo/dgrid/issues/10)
-	* [ ] [Placeholder rows](https://github.com/dojo/dgrid/issues/9)
-* [ ] `dojo/widget-core` [Focus Management](https://github.com/dojo/widget-core/issues/107)
-* [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
-* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
-* [ ] `dojo/widgets` Refactor existing widgets to use `meta`.
-* [ ] `dojo/widgets` Default theme
-* [ ] `dojo/widgets` Add additional widgets
-	* [ ] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
-	* [ ] [Menu](https://github.com/dojo/widgets/issues/52)
-	* [ ] [Tooltip](https://github.com/dojo/widgets/issues/92)
-* [ ] `dojo/widget-core` [Focus Management](https://github.com/dojo/widget-core/issues/107)
-* [ ] `dojo/widget-core` [Unify event handling](https://github.com/dojo/widget-core/issues/508)
-* [ ] `dojo/widget-core` [Functional animations](https://github.com/dojo/widget-core/issues/70)
+* [X] `dojo/widgets` Refactor existing widgets to use `meta`.
+* [X] `dojo/widgets` Default theme
+* [X] `dojo/widgets` Add additional widgets
+	* [X] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
 
 # Milestone Beta 2
 
@@ -80,7 +105,7 @@
 	* [x] Customizable [Cell Content](https://github.com/dojo/dgrid/issues/37) and [Headers/Footers](https://github.com/dojo/dgrid/issues/38)
 * [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
 * [x] `dojo/widget-core` [Add dimensions and intersection observer support to `meta`](https://github.com/dojo/widget-core/issues/507)
-* [x] `dojo/widget-core`] Significant API refinements to streamline and simply usage and consistency 
+* [x] `dojo/widget-core`] Significant API refinements to streamline and simply usage and consistency
 * [x] `dojo/widgets` Add additional widgets
 	* [x] [Calendar](https://github.com/dojo/widgets/issues/1)
 	* [x] [TimePicker](https://github.com/dojo/widgets/issues/100)
@@ -94,7 +119,7 @@
 * [x] `dojo/widgets` Add additional widgets
 	* [x] [SplitPane](https://github.com/dojo/widgets/issues/110)
 	* [x] [Add icon via stackable themes](https://github.com/dojo/widgets/issues/54)
-* [x] `dojo/web-editor` New [dojo/web-editor](https://github.com/dojo/web-editor/) package that extends Monaco editor for multi-file, TypeScript IntelliSense browser editor 
+* [x] `dojo/web-editor` New [dojo/web-editor](https://github.com/dojo/web-editor/) package that extends Monaco editor for multi-file, TypeScript IntelliSense browser editor
 
 # Milestone 2017.04 ✅
 
@@ -218,7 +243,7 @@ The following packages will be considered beta at the time of the Beta 1 release
 * [x] Migrate to native Promises when available
 * [x] Complete migration to TypeScript 2.0, including strict null checks, no implicit `this` and usage of `readonly`
 
-# Milestone 2016.09 ✅ 
+# Milestone 2016.09 ✅
 
 * [x] `dojo/cli` Updates to tooling and packaging making it easier to ship packages
 * [x] `dojo/compose` Improvements to class system
