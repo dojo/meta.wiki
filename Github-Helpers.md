@@ -1,4 +1,5 @@
-If you need to create an issue that effects all repos (e.g. upgrade to TypeScript vX.X) then you need to track the effort across all our repos, so just paste this into the commentary for the issue:
+If you need to create an issue that effects all repos (e.g. upgrade to TypeScript vX.X) then you need to track
+the effort across all our repos, so just paste this into the commentary for the issue:
 
 ```md
 - [ ] [`dojo/cli`](https://github.com/dojo/cli)
