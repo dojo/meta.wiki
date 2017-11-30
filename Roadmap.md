@@ -18,7 +18,7 @@
 * [ ] Improvements to tooling around theme creation
 * [ ] Migrate to TypeScript 2.6
 
-# Beta 4 (Nov 2017)
+# Beta 4 (Nov 2017) ✅
 
 * [X] `dojo/widget-core` [Integrated virtual DOM](https://github.com/dojo/widget-core/pull/728)
 * [X] `dojo/widget-core` Changes to classes
@@ -40,7 +40,7 @@
 * [X] Importing of `tslib`
 * [X] [Migrate to Intern 4 for testing](https://github.com/dojo/meta/issues/192)
 
-# Beta 3 (Oct 2017)
+# Beta 3 (Oct 2017) ✅
 
 * [X] `dojo/widgets` Refactor existing widgets to use `meta` DOM abstraction.
 * [X] `dojo/widgets` Migrate tests to use `test/extras`
@@ -51,11 +51,11 @@
 * [X] `dojo/widget-core` [Add `Drag` meta provider](https://github.com/dojo/widget-core/pull/637)
 * [X] `dojo/widget-core` [Add `IntersectionOberserver` meta provider](https://github.com/dojo/widget-core/pull/696)
 
-# Milestone 2017.09
+# Milestone 2017.09 ✅
 
 * [X] `dojo/stores` Add [REST](https://github.com/dojo/stores/issues/124) API
 
-# Milestone 2017.08
+# Milestone 2017.08 ✅
 
 * [x] `dojo/dgrid`
 	* [x] [DataProviders](https://github.com/dojo/dgrid/issues/4)
@@ -64,7 +64,7 @@
 * [X] `dojo/widgets` Add additional widgets
 	* [X] [Addons for TextInput](https://github.com/dojo/widgets/issues/91)
 
-# Milestone Beta 2
+# Milestone Beta 2 ✅
 
 * [x] `dojo/routing` [Container and Outlet support](https://github.com/dojo/routing/issues/88)
 * [x] `dojo/widget-core`
