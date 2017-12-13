@@ -85,3 +85,11 @@ And if you click _Edit Draft_, you would see markdown like this:
 The bot will have attempted to categorize each commit, based on the labels of the PR or the issue the PR appears to _fix_ or _resolve_.  It will determine _Breaking Changes_ (those marked with the `breaking change` label), _Fixes_ (those marked with the `bug` label), or _Enhancements_ (those marked with the `enhancement` label).  If it can't determine it, it will place at the end in the uncategorized section.  Ideally you would place any uncategorized issues in the appropriate category.
 
 After editing, you can select the _Publish release_ button and now the release will be noted as such on GitHub.
+
+### Using `--from`
+
+In certain situations, the bot might not be able to determine the previous release automatically from a particular tag (if for example the release falls out of alpha-numeric order).  In that case, you can explicitly use the `--from` to generate the release notes.  For example, we could have been explicit with our example above:
+
+```
+$ bubba release core v0.3.0 --from v0.2.0
+```
