@@ -3,8 +3,10 @@ the effort across all our repos, so just paste this into the commentary for the 
 
 ```md
 - [ ] [`dojo/cli`](https://github.com/dojo/cli)
-- [ ] [`dojo/cli-build`](https://github.com/dojo/cli-build)
+- [ ] [`dojo/cli-build-app`](https://github.com/dojo/cli-build-app)
+- [ ] [`dojo/cli-build-webpack`](https://github.com/dojo/cli-build-webpack)
 - [ ] [`dojo/cli-create-app`](https://github.com/dojo/cli-create-app)
+- [ ] [`dojo/cli-create-theme`](https://github.com/dojo/cli-create-theme)
 - [ ] [`dojo/cli-create-widget`](https://github.com/dojo/cli-create-widget)
 - [ ] [`dojo/cli-export-project`](https://github.com/dojo/cli-export-project)
 - [ ] [`dojo/cli-test-intern`](https://github.com/dojo/cli-test-intern)
