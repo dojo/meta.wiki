@@ -81,7 +81,7 @@ Scroll to the end and find the _Add a Repo +_ link.  Choose the repository to me
 
 ## Adding to `dojo/meta`
 
-You should update the `dojo/meta/README.md` with appropriate information about the package.
+You should update the `dojo/meta/README.md` with appropriate information about the package.  Also, you should add the package to [`dojo/meta/data/packages.json`](https://github.com/dojo/meta/blob/master/data/packages.json), which will ensure that applications that depend on this information are updated correctly.
 
 Also, update the markdown in [GitHub Helpers](./Github-Helpers) wiki page with the repo.
 
