@@ -22,7 +22,6 @@ the effort across all our repos, so just paste this into the commentary for the 
 - [ ] [`dojo/loader`](https://github.com/dojo/loader)
 - [ ] [`dojo/routing`](https://github.com/dojo/routing)
 - [ ] [`dojo/shim`](https://github.com/dojo/shim)
-- [ ] [`dojo/static-optimize-plugin`](https://github.com/dojo/static-optimize-plugin)
 - [ ] [`dojo/stores`](https://github.com/dojo/stores)
 - [ ] [`dojo/streams`](https://github.com/dojo/streams)
 - [ ] [`dojo/widget-core`](https://github.com/dojo/widget-core)
