@@ -11,6 +11,8 @@ the effort across all our repos, so just paste this into the commentary for the 
 - [ ] [`dojo/cli-export-project`](https://github.com/dojo/cli-export-project)
 - [ ] [`dojo/cli-test-intern`](https://github.com/dojo/cli-test-intern)
 - [ ] [`dojo/core`](https://github.com/dojo/core)
+- [ ] [`dojo/devtool`](https://github.com/dojo/devtool)
+- [ ] [`dojo/diagnostics`](https://github.com/dojo/diagnostics)
 - [ ] [`dojo/dgrid`](https://github.com/dojo/dgrid)
 - [ ] [`dojo/examples`](https://github.com/dojo/examples)
 - [ ] [`dojo/has`](https://github.com/dojo/has)
