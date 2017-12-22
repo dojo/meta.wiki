@@ -1,4 +1,4 @@
-# Release Candidate 1 (Jan 2018)
+# Release Candidate 1 (Feb 2018)
 
 * [ ] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
@@ -7,7 +7,7 @@
 * [ ] `dojo/diagnostics` A diagnostic API for debugging Dojo 2 applications
 * [ ] Migrate to TypeScript 2.7
 
-# Beta 5 (Dec 2017)
+# Beta 5 (Jan 2018)
 
 * [ ] `dojo/cli-build-webpack` Re-architecture of the build system
 * [ ] `dojo/widget-core` Improvements to using Custom Elements/Web Components
