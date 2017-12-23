@@ -12,7 +12,7 @@
 * [ ] `dojo/cli-build-webpack` Re-architecture of the build system
 * [ ] `dojo/widget-core` Improvements to using Custom Elements/Web Components
 * [ ] `dojo/widget-core` More performance/memory improvements
-* [ ] `dojo/widgets` Additional widgets:
+* [ ] `dojo/widgets` :sparkles: New Widgets :sparkles:
   * [x] [`Progress`](https://github.com/dojo/widgets/issues/385)
   * [x] [`Toolbar`](https://github.com/dojo/widgets/issues/386)
 * [ ] `dojo/examples` [Usage of new `dojo/stores` API](https://github.com/dojo/examples/issues/254) examples
