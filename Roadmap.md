@@ -13,10 +13,11 @@
 * [ ] `dojo/widget-core` Improvements to using Custom Elements/Web Components
 * [ ] `dojo/widget-core` More performance/memory improvements
 * [ ] `dojo/widgets` Additional widgets:
-  * [ ] `Toolbar`
-* [ ] `dojo/examples` Usage of new `dojo/stores` API examples
+  * [x] [`Progress`](https://github.com/dojo/widgets/issues/385)
+  * [x] [`Toolbar`](https://github.com/dojo/widgets/issues/386)
+* [ ] `dojo/examples` [Usage of new `dojo/stores` API](https://github.com/dojo/examples/issues/254) examples
 * [ ] Improvements to tooling around theme creation
-* [ ] Migrate to TypeScript 2.6
+* [ ] [Migrate to TypeScript 2.6](https://github.com/dojo/meta/issues/210)
 
 # Beta 4 (Nov 2017) ✅
 
