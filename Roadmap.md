@@ -7,7 +7,7 @@
   * [ ] `dojo/diagnostics` A [diagnostic API for debugging Dojo 2 applications](https://github.com/dojo/diagnostics)
 * [ ] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
-* Dojo 1 flat theme interoperability
+* [ ] Dojo 1 flat theme interoperability
 
 # Beta 5 (Jan 2018)
 
