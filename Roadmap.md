@@ -10,14 +10,14 @@
 # Beta 5 (Jan 2018)
 
 * [ ] `dojo/cli-build-webpack` Re-architecture of the build system
-* [ ] `dojo/widget-core` Improvements to using Custom Elements/Web Components
+* [x] `dojo/widget-core` [Improvements to using Custom Elements/Web Components](https://github.com/dojo/widget-core/issues/788)
 * [ ] `dojo/widget-core` More performance/memory improvements
-* [ ] `dojo/widgets` :sparkles: New Widgets :sparkles:
+* [x] `dojo/widgets` :sparkles: New Widgets :sparkles:
   * [x] [`Progress`](https://github.com/dojo/widgets/issues/385)
   * [x] [`Toolbar`](https://github.com/dojo/widgets/issues/386)
 * [ ] `dojo/examples` [Usage of new `dojo/stores` API](https://github.com/dojo/examples/issues/254) examples
-* [ ] Improvements to tooling around theme creation
-* [ ] [Migrate to TypeScript 2.6](https://github.com/dojo/meta/issues/210)
+* [x] `dojo/cli-create-theme` Improvements to [tooling around theme creation](https://github.com/dojo/cli-create-theme)
+* [x] [Migrate to TypeScript 2.6](https://github.com/dojo/meta/issues/210)
 
 # Beta 4 (Nov 2017) ✅
 
