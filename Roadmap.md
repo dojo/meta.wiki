@@ -15,7 +15,7 @@
 * [x] `dojo/widgets` :sparkles: New Widgets :sparkles:
   * [x] [`Progress`](https://github.com/dojo/widgets/issues/385)
   * [x] [`Toolbar`](https://github.com/dojo/widgets/issues/386)
-* [ ] `dojo/examples` [Usage of new `dojo/stores` API](https://github.com/dojo/examples/issues/254) examples
+* [x] `dojo/examples` [Usage of new `dojo/stores` API](https://github.com/dojo/examples/issues/254) examples
 * [x] `dojo/cli-create-theme` Improvements to [tooling around theme creation](https://github.com/dojo/cli-create-theme)
 * [x] [Migrate to TypeScript 2.6](https://github.com/dojo/meta/issues/210)
 
