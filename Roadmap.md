@@ -3,7 +3,7 @@
 * [ ] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
 * [ ] More end developer tooling improvements
-* [ ] `dojo/devtool` A development tool for Dojo 2 (Chrome and Firefox)
+* [ ] `dojo/devtool` A [development tool for Dojo 2](https://github.com/dojo/devtool) (Chrome and Firefox)
 * [ ] `dojo/diagnostics` A diagnostic API for debugging Dojo 2 applications
 * [ ] Migrate to TypeScript 2.7
 
