@@ -1,6 +1,6 @@
 # Release Candidate 1 (Feb 2018)
 
-* [ ] `dojo/cli-build-webpack` Finish re-architecture of the build system
+* [ ] `dojo/cli-build-app` Finish re-architecture of the build system
 * [ ] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
 * [ ] More end developer tooling improvements
@@ -9,7 +9,7 @@
 
 # Beta 5 (Jan 2018)
 
-* [x] `dojo/cli-build-webpack` Initial [re-architecture of the build system](https://github.com/dojo/cli-build-app)
+* [x] `dojo/cli-build-app` Initial [re-architecture of the build system](https://github.com/dojo/cli-build-app)
 * [x] `dojo/widget-core` [Improvements to using Custom Elements/Web Components](https://github.com/dojo/widget-core/issues/788)
 * [x] `dojo/widget-core` More performance/memory improvements
 * [x] `dojo/widgets` :sparkles: New Widgets :sparkles:
