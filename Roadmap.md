@@ -1,6 +1,7 @@
 # Release Candidate 1 (Feb 2018)
 
 * [ ] `dojo/cli-build-app` Finish re-architecture of the build system
+* [ ] `dojo/cli-build-widget` [Focused build process for Dojo 2 widgets as web components](https://github.com/dojo/cli-build-webpack/issues/257)
 * [ ] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
 * [ ] More end developer tooling improvements
