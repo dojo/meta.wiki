@@ -1,12 +1,13 @@
 # Release Candidate 1 (Feb 2018)
 
-* [ ] `dojo/cli-build-app` Finish re-architecture of the build system
-* [ ] `dojo/cli-build-widget` [Focused build process for Dojo 2 widgets as web components](https://github.com/dojo/cli-build-webpack/issues/257)
+* [ ] More end developer tooling improvements
+  * [ ] `dojo/cli-build-app` Finish re-architecture of the build system
+  * [ ] `dojo/cli-build-widget` [Focused build process for Dojo 2 widgets as web components](https://github.com/dojo/cli-build-webpack/issues/257)
+  * [ ] `dojo/devtool` A [development tool for Dojo 2](https://github.com/dojo/devtool) (Chrome and Firefox)
+  * [ ] `dojo/diagnostics` A [diagnostic API for debugging Dojo 2 applications](https://github.com/dojo/diagnostics)
 * [ ] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
-* [ ] More end developer tooling improvements
-* [ ] `dojo/devtool` A [development tool for Dojo 2](https://github.com/dojo/devtool) (Chrome and Firefox)
-* [ ] `dojo/diagnostics` A [diagnostic API for debugging Dojo 2 applications](https://github.com/dojo/diagnostics)
+* Dojo 1 flat theme interoperability
 
 # Beta 5 (Jan 2018)
 
