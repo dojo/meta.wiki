@@ -1,3 +1,7 @@
+# 2.0.0 (Feb 2018)
+
+* [ ] Bug fixes from release candidates
+
 # Release Candidate 1 (Feb 2018)
 
 * [ ] More end developer tooling improvements
