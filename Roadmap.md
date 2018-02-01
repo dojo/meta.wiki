@@ -1,3 +1,10 @@
+# Post 2.0.0
+
+* [ ] `dojo/dgrid` Initial stable dgrid component
+* [ ] `dojo/devtool` Stable Dojo development tools
+* [ ] `dojo/diagnostics` Stable diagnostic APIs
+
+
 # 2.0.0 (Feb 2018)
 
 * [ ] Bug fixes from release candidates
@@ -7,7 +14,6 @@
 * [ ] More end developer tooling improvements
   * [ ] `dojo/cli-build-app` Finish re-architecture of the build system
   * [ ] `dojo/cli-build-widget` [Focused build process for Dojo 2 widgets as web components](https://github.com/dojo/cli-build-webpack/issues/257)
-/dojo/diagnostics)
 * [x] `dojo/stores` [Refactor Undo into more general History Collector](https://github.com/dojo/stores/pull/157)
 * [x] `dojo/test-extras` [Refactor test-extras for subtree rending widget updates](https://github.com/dojo/test-extras/issues/101)
 * [x] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
