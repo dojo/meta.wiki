@@ -1,4 +1,4 @@
-# Post 2.0.0
+# Future (After 2.0)
 
 * [ ] `dojo/dgrid` Initial stable dgrid component
 * [ ] `dojo/devtool` Stable Dojo development tools
