@@ -8,6 +8,8 @@
   * [ ] `dojo/cli-build-app` Finish re-architecture of the build system
   * [ ] `dojo/cli-build-widget` [Focused build process for Dojo 2 widgets as web components](https://github.com/dojo/cli-build-webpack/issues/257)
 /dojo/diagnostics)
+* [x] `dojo/stores` [Refactor Undo into more general History Collector](https://github.com/dojo/stores/pull/157)
+* [x] `dojo/test-extras` [Refactor test-extras for subtree rending widget updates](https://github.com/dojo/test-extras/issues/101)
 * [x] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
 * [ ] [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
