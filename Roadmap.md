@@ -3,7 +3,8 @@
 * [ ] `dojo/dgrid` Initial stable dgrid component
 * [ ] `dojo/devtool` Stable Dojo development tools
 * [ ] `dojo/diagnostics` Stable diagnostic APIs
-
+* [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
+* [ ] [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
 
 # 2.0.0 (Feb 2018)
 
@@ -17,8 +18,8 @@
 * [x] `dojo/stores` [Refactor Undo into more general History Collector](https://github.com/dojo/stores/pull/157)
 * [x] `dojo/test-extras` [Refactor test-extras for subtree rending widget updates](https://github.com/dojo/test-extras/issues/101)
 * [x] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
-* [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
-* [ ] [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
+* [x] `dojo/widget-core` [Subtree rendering](https://github.com/dojo/widget-core/issues/767)
+* [x] `dojo/widget-core` Numerous custom elements refinements and bug fixes
 
 # Beta 5 (Jan 2018) ✅
 
