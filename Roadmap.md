@@ -19,7 +19,7 @@
 * [x] `dojo/test-extras` [Refactor test-extras for subtree rending widget updates](https://github.com/dojo/test-extras/issues/101)
 * [x] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [x] `dojo/widget-core` [Subtree rendering](https://github.com/dojo/widget-core/issues/767)
-* [x] `dojo/widget-core` Numerous custom elements refinements and bug fixes
+* [ ] `dojo/widget-core` [Custom elements refactor](https://github.com/dojo/widget-core/pull/864) and bug fixes
 
 # Beta 5 (Jan 2018) ✅
 
