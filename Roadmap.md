@@ -20,7 +20,7 @@
 * [x] `dojo/widgets` [Icon widget](https://github.com/dojo/widgets/issues/463)
 * [x] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [x] `dojo/widget-core` [Subtree rendering](https://github.com/dojo/widget-core/issues/767)
-* [ ] `dojo/widget-core` [Custom elements refactor](https://github.com/dojo/widget-core/pull/864) and bug fixes
+* [x] `dojo/widget-core` [Custom elements refactor](https://github.com/dojo/widget-core/pull/864) and bug fixes
 
 # Beta 5 (Jan 2018) ✅
 
