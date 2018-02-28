@@ -17,6 +17,7 @@
   * [x] `dojo/cli-build-widget` [Focused build process for Dojo 2 widgets as web components](https://github.com/dojo/cli-build-webpack/issues/257)
 * [x] `dojo/stores` [Refactor Undo into more general History Collector](https://github.com/dojo/stores/pull/157)
 * [x] `dojo/test-extras` [Refactor test-extras for subtree rending widget updates](https://github.com/dojo/test-extras/issues/101)
+* [x] `dojo/widgets` [Icon widget](https://github.com/dojo/widgets/issues/463)
 * [x] `dojo/widget-core` [Finish DOM abstraction](https://github.com/dojo/widget-core/issues/559)
 * [x] `dojo/widget-core` [Subtree rendering](https://github.com/dojo/widget-core/issues/767)
 * [ ] `dojo/widget-core` [Custom elements refactor](https://github.com/dojo/widget-core/pull/864) and bug fixes
