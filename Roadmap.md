@@ -3,8 +3,8 @@
 * [ ] `dojo/dgrid` Initial stable dgrid component
 * [ ] `dojo/devtool` Stable Dojo development tools
 * [ ] `dojo/diagnostics` Stable diagnostic APIs
+* [ ] `dojo/themes` [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
 * [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
-* [ ] [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
 
 # 2.0.0 (Feb 2018)
 
