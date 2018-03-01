@@ -10,7 +10,11 @@
 
 * [ ] Bug fixes from release candidates
 
-# Release Candidate 1 (Feb 2018)
+# Release Candidate 2 (Mar 2018)
+
+* [ ] Bug fixes from Release Candidate 1
+
+# Release Candidate 1 (Mar 2018) ✅
 
 * [x] More end developer tooling improvements
   * [x] `dojo/cli-build-app` Finish re-architecture of the build system
