@@ -6,13 +6,14 @@
 * [ ] `dojo/themes` [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
 * [ ] `dojo/widgets` [Standardize widget events](https://github.com/dojo/widgets/issues/302)
 
-# 2.0.0 (Feb 2018)
+# 2.0.0 (Mar 2018)
 
 * [ ] Bug fixes from release candidates
 
 # Release Candidate 2 (Mar 2018)
 
 * [ ] Bug fixes from Release Candidate 1
+* [ ] `dojo/widgets` [Separate Toggle from Checkbox](https://github.com/dojo/widgets/pull/480)
 
 # Release Candidate 1 (Mar 2018) ✅
 
