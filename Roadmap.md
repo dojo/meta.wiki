@@ -9,6 +9,7 @@
 # 2.0.0 (Mar 2018)
 
 * [ ] Bug fixes from release candidates
+* [ ] Documentation refinements
 
 # Release Candidate 2 (Mar 2018)
 
