@@ -13,6 +13,7 @@
 # Release Candidate 2 (Mar 2018)
 
 * [ ] Bug fixes from Release Candidate 1
+  * [x] `dojo/widgets` [Ensure Icon widget is themed](https://github.com/dojo/widgets/pull/523)
 * [ ] `dojo/widgets` [Separate Toggle from Checkbox](https://github.com/dojo/widgets/pull/480)
 
 # Release Candidate 1 (Mar 2018) ✅
