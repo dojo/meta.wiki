@@ -18,6 +18,7 @@
   * [ ] `dojo/cli-build-widget` [Enums and non-legacy builds](https://github.com/dojo/cli-build-widget/issues/14)
   * [ ] `dojo/cli-create-widget` [Separator in import](https://github.com/dojo/cli-create-widget/issues/15)
   * [x] `dojo/cli-test-intern` [Error when ejecting an app](https://github.com/dojo/cli-test-intern/issues/101)
+  * [ ] `dojo/core` [Forward compatibility with TS 2.7](https://github.com/dojo/core/pull/384)
   * [ ] `dojo/routing` [Type the `nav` routing event](https://github.com/dojo/routing/issues/132)
   * [ ] `dojo/stores` [Type the `StoreContainer` directly](https://github.com/dojo/stores/issues/165)
   * [ ] `dojo/widget-core` [Create base registry by default](https://github.com/dojo/widget-core/issues/895)
