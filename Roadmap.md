@@ -15,6 +15,7 @@
 * [ ] Bug fixes from Release Candidate 1
   * [x] `dojo/cli` [Dojo build test return code](https://github.com/dojo/cli/issues/209)
   * [ ] `dojo/cli` [Preserve `.dojorc` arguments as defaults](https://github.com/dojo/cli/issues/210)
+  * [x] `dojo/cli` [CLI extension discovery with private npm registries](https://github.com/dojo/cli/issues/218)
   * [ ] `dojo/cli-build-widget` [Enums and non-legacy builds](https://github.com/dojo/cli-build-widget/issues/14)
   * [ ] `dojo/cli-create-widget` [Separator in import](https://github.com/dojo/cli-create-widget/issues/15)
   * [x] `dojo/cli-test-intern` [Error when ejecting an app](https://github.com/dojo/cli-test-intern/issues/101)
