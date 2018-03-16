@@ -13,8 +13,15 @@
 # Release Candidate 2 (Mar 2018)
 
 * [ ] Bug fixes from Release Candidate 1
-  * [x] `dojo/widgets` [Ensure Icon widget is themed](https://github.com/dojo/widgets/pull/523)
-* [ ] `dojo/widgets` [Separate Toggle from Checkbox](https://github.com/dojo/widgets/pull/480)
+  * [x] `dojo/cli` [Dojo build test return code](https://github.com/dojo/cli/issues/209)
+  * [ ] `dojo/cli` [Preserve `.dojorc` arguments as defaults](https://github.com/dojo/cli/issues/210)
+  * [ ] `dojo/cli-build-widget` [Enums and non-legacy builds](https://github.com/dojo/cli-build-widget/issues/14)
+  * [ ] `dojo/cli-create-widget` [Separator in import](https://github.com/dojo/cli-create-widget/issues/15)
+  * [x] `dojo/cli-test-intern` [Error when ejecting an app](https://github.com/dojo/cli-test-intern/issues/101)
+  * [ ] `dojo/routing` [Type the `nav` routing event](https://github.com/dojo/routing/issues/132)
+  * [ ] `dojo/stores` [Type the `StoreContainer` directly](https://github.com/dojo/stores/issues/165)
+  * [ ] `dojo/widget-core` [Create base registry by default](https://github.com/dojo/widget-core/issues/895)
+  * [x] `dojo/widgets` [Ensure Icon widget is themed](https://github.com/dojo/widgets/issues/522)
 
 # Release Candidate 1 (Mar 2018) ✅
 
