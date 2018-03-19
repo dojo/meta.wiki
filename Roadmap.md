@@ -25,7 +25,7 @@
   * [ ] `dojo/stores` [Type the `StoreContainer` directly](https://github.com/dojo/stores/issues/165)
   * [ ] `dojo/widget-core` [Create base registry by default](https://github.com/dojo/widget-core/issues/895)
   * [x] `dojo/widgets` [Ensure Icon widget is themed](https://github.com/dojo/widgets/issues/522)
-  * [ ] `dojo/widgets` [Enum widget transpilation](https://github.com/dojo/widgets/issues/524)
+  * [x] `dojo/widgets` [Enum widget transpilation](https://github.com/dojo/widgets/issues/524)
 
 # Release Candidate 1 (Mar 2018) ✅
 
