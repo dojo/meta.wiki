@@ -14,16 +14,15 @@
 
 * [ ] Bug fixes from Release Candidate 1
   * [x] `dojo/cli` [Dojo build test return code](https://github.com/dojo/cli/issues/209)
-  * [ ] `dojo/cli` [Preserve `.dojorc` arguments as defaults](https://github.com/dojo/cli/issues/210)
+  * [x] `dojo/cli` [Preserve `.dojorc` arguments as defaults](https://github.com/dojo/cli/issues/210)
   * [x] `dojo/cli` [CLI extension discovery with private npm registries](https://github.com/dojo/cli/issues/218)
   * [ ] `dojo/cli-build-widget` [Enums and non-legacy builds](https://github.com/dojo/cli-build-widget/issues/14)
   * [ ] `dojo/cli-create-widget` [Separator in import](https://github.com/dojo/cli-create-widget/issues/15)
   * [x] `dojo/cli-test-intern` [Error when ejecting an app](https://github.com/dojo/cli-test-intern/issues/101)
   * [x] `dojo/core` [Forward compatibility with TS 2.7](https://github.com/dojo/core/pull/384)
   * [x] `dojo/loader` [Don't leak global defintions](https://github.com/dojo/loader/pull/155)
-  * [ ] `dojo/routing` [Type the `nav` routing event](https://github.com/dojo/routing/issues/132)
-  * [ ] `dojo/stores` [Type the `StoreContainer` directly](https://github.com/dojo/stores/issues/165)
-  * [ ] `dojo/widget-core` [Create base registry by default](https://github.com/dojo/widget-core/issues/895)
+  * [x] `dojo/routing` [Type the `nav` routing event](https://github.com/dojo/routing/issues/132)
+  * [x] `dojo/stores` [Type the `StoreContainer` directly](https://github.com/dojo/stores/issues/165)
   * [x] `dojo/widgets` [Ensure Icon widget is themed](https://github.com/dojo/widgets/issues/522)
   * [x] `dojo/widgets` [Enum widget transpilation](https://github.com/dojo/widgets/issues/524)
 
