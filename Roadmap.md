@@ -24,6 +24,7 @@
   * [x] `dojo/loader` [Don't leak global defintions](https://github.com/dojo/loader/pull/155)
   * [x] `dojo/routing` [Type the `nav` routing event](https://github.com/dojo/routing/issues/132)
   * [x] `dojo/stores` [Type the `StoreContainer` directly](https://github.com/dojo/stores/issues/165)
+  * [ ] `dojo/webpack-contrib` [Automatic lazy load of widgets per .dojorc](https://github.com/dojo/webpack-contrib/issues/19)
   * [x] `dojo/widget-core` [Improve handling of lazily-loaded i18n bundles](https://github.com/dojo/widget-core/issues/866)
   * [x] `dojo/widgets` [Ensure Icon widget is themed](https://github.com/dojo/widgets/issues/522)
   * [x] `dojo/widgets` [Enum widget transpilation](https://github.com/dojo/widgets/issues/524)
