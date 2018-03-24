@@ -26,6 +26,7 @@
   * [x] `dojo/stores` [Type the `StoreContainer` directly](https://github.com/dojo/stores/issues/165)
   * [x] `dojo/webpack-contrib` [Automatic lazy load of widgets per .dojorc](https://github.com/dojo/webpack-contrib/issues/19)
   * [x] `dojo/widget-core` [Improve handling of lazily-loaded i18n bundles](https://github.com/dojo/widget-core/issues/866)
+  * [ ] `dojo/widget-core` [Allow widget i18n bundles to be overridden](https://github.com/dojo/widget-core/issues/901)
   * [x] `dojo/widgets` [Ensure Icon widget is themed](https://github.com/dojo/widgets/issues/522)
   * [x] `dojo/widgets` [Enum widget transpilation](https://github.com/dojo/widgets/issues/524)
 
