@@ -5,7 +5,7 @@
 * [ ] `dojo/diagnostics` Stable diagnostic APIs
 * [ ] `dojo/themes` [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
 
-# 2.0.0 (Mar 2018)
+# 2.0.0 (Apr 2018)
 
 * [ ] Bug fixes from release candidates
 * [ ] Documentation refinements
