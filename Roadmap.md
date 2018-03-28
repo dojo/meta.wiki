@@ -16,7 +16,6 @@
   * [x] `dojo/cli` [Dojo build test return code](https://github.com/dojo/cli/issues/209)
   * [x] `dojo/cli` [Preserve `.dojorc` arguments as defaults](https://github.com/dojo/cli/issues/210)
   * [x] `dojo/cli` [CLI extension discovery with private npm registries](https://github.com/dojo/cli/issues/218)
-  * [x] `dojo/cli` [Add `--save-args` flag to write new command defaults to dojorc](https://github.com/dojo/cli/issues/211)
   * [x] `cli-build-app` [Use registry transformer](https://github.com/dojo/cli-build-app/pull/79)
   * [x] `dojo/cli-build-widget` [Enums and non-legacy builds](https://github.com/dojo/cli-build-widget/issues/14)
   * [x] `dojo/cli-create-widget` [Separator in import](https://github.com/dojo/cli-create-widget/issues/15)
