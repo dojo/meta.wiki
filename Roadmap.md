@@ -10,13 +10,13 @@
 * [ ] Bug fixes from release candidates
 * [ ] Documentation refinements
 
-# Release Candidate 2 (Mar 2018)
+# Release Candidate 2 (Mar 2018) ✅
 
-* [ ] Bug fixes from Release Candidate 1
+* [x] Bug fixes from Release Candidate 1
   * [x] `dojo/cli` [Dojo build test return code](https://github.com/dojo/cli/issues/209)
   * [x] `dojo/cli` [Preserve `.dojorc` arguments as defaults](https://github.com/dojo/cli/issues/210)
   * [x] `dojo/cli` [CLI extension discovery with private npm registries](https://github.com/dojo/cli/issues/218)
-  * [ ] `dojo/cli` [Add `--save-args` flag to write new command defaults to dojorc](https://github.com/dojo/cli/issues/211)
+  * [x] `dojo/cli` [Add `--save-args` flag to write new command defaults to dojorc](https://github.com/dojo/cli/issues/211)
   * [x] `cli-build-app` [Use registry transformer](https://github.com/dojo/cli-build-app/pull/79)
   * [x] `dojo/cli-build-widget` [Enums and non-legacy builds](https://github.com/dojo/cli-build-widget/issues/14)
   * [x] `dojo/cli-create-widget` [Separator in import](https://github.com/dojo/cli-create-widget/issues/15)
@@ -28,7 +28,6 @@
   * [x] `dojo/webpack-contrib` [Automatic lazy load of widgets per .dojorc](https://github.com/dojo/webpack-contrib/issues/19)
   * [x] `dojo/webpack-contrib` [Fix module path for lookup in registry transformer](https://github.com/dojo/webpack-contrib/pull/45)
   * [x] `dojo/widget-core` [Improve handling of lazily-loaded i18n bundles](https://github.com/dojo/widget-core/issues/866)
-  * [ ] `dojo/widget-core` [Allow widget i18n bundles to be overridden](https://github.com/dojo/widget-core/issues/901)
   * [x] `dojo/widget-core` [Support registry factory for custom elements](https://github.com/dojo/widget-core/pull/903)
   * [x] `dojo/widgets` [Ensure Icon widget is themed](https://github.com/dojo/widgets/issues/522)
   * [x] `dojo/widgets` [Enum widget transpilation](https://github.com/dojo/widgets/issues/524)
