@@ -9,6 +9,7 @@
 
 * [ ] Bug fixes from release candidates
 * [ ] Documentation refinements
+* [x] `dojo/widget-core` [ResizeObserver meta](https://github.com/dojo/widget-core/issues/618)
 
 # Release Candidate 2 (Mar 2018) ✅
 
