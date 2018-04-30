@@ -5,11 +5,28 @@
 * [ ] `dojo/diagnostics` Stable diagnostic APIs
 * [ ] `dojo/themes` [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
 
-# 2.0.0 (Apr 2018)
+# 2.0.0 (May 1st, 2018)
 
-* [ ] Bug fixes from release candidates
+* [x] Breaking changes
+  * [x] `dojo/widget-core` [Functional Factory Injector](https://github.com/dojo/widget-core/pull/910)
+  * [x] `dojo/widgets` [Rename widget id properties](https://github.com/dojo/widgets/pull/530)
+* [x] Bug fixes from release candidates
+  * [x] `dojo/cli` [Dojo build test return code](https://github.com/dojo/cli/issues/209)
+  * [x] `dojo/cli` [Preserve `.dojorc` arguments as defaults](https://github.com/dojo/cli/issues/210)
+  * [x] `dojo/cli` [CLI extension discovery with private npm registries](https://github.com/dojo/cli/issues/218)
+  * [x] `dojo/cli-build-app` [Do not end the process while serving](https://github.com/dojo/cli-build-app/pull/84)
+  * [x] `dojo/core` [Make test request using currently active protocol](https://github.com/dojo/core/pull/388)
+  * [x] `dojo/core` [Move createHandle's destroy from context to a flag](https://github.com/dojo/core/pull/391)
+  * [x] `dojo/widget-core` [Execute animations for nodes when a widget is added or removed](https://github.com/dojo/widget-core/pull/920)
+  * [x] `dojo/widgets` [Improve SplitPane behavior](https://github.com/dojo/widgets/issues/536)
+  * [x] `dojo/widgets` [Making .outputTooltip class on slider themable](https://github.com/dojo/widgets/pull/540)
+  * [x] `dojo/widgets` [Various Calendar improvements](https://github.com/dojo/widgets/pull/543)
+  * [x] `dojo/widgets` [Dialog focus handling](https://github.com/dojo/widgets/pull/548)
 * [ ] Documentation refinements
-* [x] `dojo/widget-core` [ResizeObserver meta](https://github.com/dojo/widget-core/issues/618)
+* [x] Enhancements
+  * [x] `dojo/cli` [Override yargs help output with custom help renderer](https://github.com/dojo/cli/pull/229)
+  * [x] `dojo/widget-core` [ResizeObserver meta](https://github.com/dojo/widget-core/issues/618)
+  * [x] `dojo/widget-core` [Reference check dom nodes for vnodes created using the dom() pragma](https://github.com/dojo/widget-core/pull/918)
 
 # Release Candidate 2 (Mar 2018) ✅
 
