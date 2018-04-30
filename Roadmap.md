@@ -5,7 +5,7 @@
 * [ ] `dojo/diagnostics` Stable diagnostic APIs
 * [ ] `dojo/themes` [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
 
-# 2.0.0 (May 1st, 2018)
+# 2.0.0 (Apr 2018)
 
 * [x] Breaking changes
   * [x] `dojo/widget-core` [Functional Factory Injector](https://github.com/dojo/widget-core/pull/910)
