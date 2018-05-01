@@ -7,8 +7,9 @@
 
 # 2.0.0 (May 2018)
 
-* [x] Breaking changes
+* [ ] Breaking changes
   * [x] `dojo/widget-core` [Functional Factory Injector](https://github.com/dojo/widget-core/pull/910)
+  * [ ] `dojo/widget-core` [Allow widget i18n bundles to be overridden](https://github.com/dojo/widget-core/pull/902)
   * [x] `dojo/widgets` [Rename widget id properties](https://github.com/dojo/widgets/pull/530)
 * [ ] Bug fixes from release candidates
   * [ ] Lock on pre-Node.js 10.0 for this release due to breaking changes in Node.js 10.0
