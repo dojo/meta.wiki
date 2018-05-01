@@ -25,6 +25,7 @@
   * [x] `dojo/widgets` [Making .outputTooltip class on slider themable](https://github.com/dojo/widgets/pull/540)
   * [x] `dojo/widgets` [Various Calendar improvements](https://github.com/dojo/widgets/pull/543)
   * [x] `dojo/widgets` [Dialog focus handling](https://github.com/dojo/widgets/pull/548)
+  * [x] `dojo/widgets` [Clean up Custom Element decorators](https://github.com/dojo/widgets/pull/549)
 * [x] Documentation refinements
 * [x] Enhancements
   * [x] `dojo/cli` [Override yargs help output with custom help renderer](https://github.com/dojo/cli/pull/229)
