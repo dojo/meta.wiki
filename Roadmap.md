@@ -9,7 +9,6 @@
 
 * [x] Breaking changes
   * [x] `dojo/widget-core` [Functional Factory Injector](https://github.com/dojo/widget-core/pull/910)
-  * [x] `dojo/widget-core` [Allow widget i18n bundles to be overridden](https://github.com/dojo/widget-core/pull/902)
   * [x] `dojo/widgets` [Rename widget id properties](https://github.com/dojo/widgets/pull/530)
 * [x] Bug fixes from release candidates
   * [x] Lock on pre-Node.js 10.0 for this release due to breaking changes in Node.js 10.0
@@ -31,6 +30,7 @@
   * [x] `dojo/cli` [Override yargs help output with custom help renderer](https://github.com/dojo/cli/pull/229)
   * [x] `dojo/widget-core` [ResizeObserver meta](https://github.com/dojo/widget-core/issues/618)
   * [x] `dojo/widget-core` [Reference check dom nodes for vnodes created using the dom() pragma](https://github.com/dojo/widget-core/pull/918)
+  * [x] `dojo/widget-core` [Allow widget i18n bundles to be overridden](https://github.com/dojo/widget-core/pull/902)
 
 # Release Candidate 2 (Mar 2018) ✅
 
