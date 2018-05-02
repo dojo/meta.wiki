@@ -5,14 +5,14 @@
 * [ ] `dojo/diagnostics` Stable diagnostic APIs
 * [ ] `dojo/themes` [Dojo 1 flat theme interoperability](https://github.com/dojo/widgets/issues/401)
 
-# 2.0.0 (May 2018)
+# 2.0.0 (May 2018) ✅
 
-* [ ] Breaking changes
+* [x] Breaking changes
   * [x] `dojo/widget-core` [Functional Factory Injector](https://github.com/dojo/widget-core/pull/910)
-  * [ ] `dojo/widget-core` [Allow widget i18n bundles to be overridden](https://github.com/dojo/widget-core/pull/902)
+  * [x] `dojo/widget-core` [Allow widget i18n bundles to be overridden](https://github.com/dojo/widget-core/pull/902)
   * [x] `dojo/widgets` [Rename widget id properties](https://github.com/dojo/widgets/pull/530)
-* [ ] Bug fixes from release candidates
-  * [ ] Lock on pre-Node.js 10.0 for this release due to breaking changes in Node.js 10.0
+* [x] Bug fixes from release candidates
+  * [x] Lock on pre-Node.js 10.0 for this release due to breaking changes in Node.js 10.0
   * [x] `dojo/cli` [Dojo build test return code](https://github.com/dojo/cli/issues/209)
   * [x] `dojo/cli` [Preserve `.dojorc` arguments as defaults](https://github.com/dojo/cli/issues/210)
   * [x] `dojo/cli` [CLI extension discovery with private npm registries](https://github.com/dojo/cli/issues/218)
