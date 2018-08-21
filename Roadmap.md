@@ -10,11 +10,11 @@ Coming Soon!
 * [x] Upgrade to be forwards compatible with TypeScript 2.6 through to 3.0 [(#66)](https://github.com/dojo/framework/pull/66)
 * [ ] Upgrade to use TypeScript 3.0 [(#55)](https://github.com/dojo/framework/issues/55)
 * [x] Dragon: New VDOM engine [(#58)](https://github.com/dojo/framework/pull/58)
-* [ ] Better VDOM debugging 
-* [ ] Enhanced VDOM scheduler
-* [ ] meta mechanism api changes
-* [x] Support lazy loading widgets directly with w() [(#69)](https://github.com/dojo/framework/pull/69)
-* [ ] Explore a new combined v() and w() wrapper
+  * [ ] Better VDOM debugging 
+  * [ ] Enhanced VDOM scheduler
+  * [ ] meta mechanism api changes
+  * [x] Support lazy loading widgets directly with w() [(#69)](https://github.com/dojo/framework/pull/69)
+  * [ ] Explore a new combined v() and w() wrapper
 * [x] Consolidate existing dojo/framework/core modules [(#53)](https://github.com/dojo/framework/pull/53)
 * [ ] New dojo platform for polyfills and ponyfills
 * [x] Functional approach to defining a routing outlet [(#63)](https://github.com/dojo/framework/pull/63)
