@@ -26,7 +26,7 @@ Coming Soon!
 
 ## CLI
 
-* [ ] Zero configuration, route-based code splitting [(#122)](https://github.com/dojo/cli-build-app/issues/122)
+* [x] Zero configuration, route-based code splitting [(#122)](https://github.com/dojo/cli-build-app/issues/122)
 * [ ] Zero configuration code splitting based on build time rendering heuristics [(#123)](https://github.com/dojo/cli-build-app/issues/123)
 * [x] Support static resources in build commands [(#130)](https://github.com/dojo/cli-build-app/pull/130) & [(#131)](https://github.com/dojo/cli-build-app/pull/131)
 * [x] Externals support for build app command [(#31)](https://github.com/dojo/cli-build-app/pull/31)
