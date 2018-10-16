@@ -3,7 +3,7 @@
 
 Coming Soon!
 
-# 4.0.0 (Approx Oct 2018)
+# 4.0.0 (15th Oct 2018)
 
 ## Framework
 
