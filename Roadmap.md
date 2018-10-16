@@ -8,52 +8,52 @@ Coming Soon!
 ## Framework
 
 * [x] Upgrade to be forwards compatible with TypeScript 2.6 through to 3.0 [(#66)](https://github.com/dojo/framework/pull/66)
-* [ ] Upgrade to use TypeScript 3.0 [(#55)](https://github.com/dojo/framework/issues/55)
+* [ ] ~Upgrade to use TypeScript 3.0~ [(#55)](https://github.com/dojo/framework/issues/55)
 * [x] Dragon: New VDOM engine [(#58)](https://github.com/dojo/framework/pull/58)
-  * [ ] Better VDOM debugging 
-  * [ ] Enhanced VDOM scheduler
-  * [ ] meta mechanism api changes
+  * [ ] ~Better VDOM debugging~ 
+  * [ ] ~Enhanced VDOM scheduler~
+  * [ ] ~meta mechanism api changes~
   * [x] Support lazy loading widgets directly with w() [(#69)](https://github.com/dojo/framework/pull/69)
-  * [ ] Explore a new combined v() and w() wrapper
+  * [ ] ~Explore a new combined v() and w() wrapper~
 * [x] Consolidate existing dojo/framework/core modules [(#53)](https://github.com/dojo/framework/pull/53)
-* [ ] New dojo platform for polyfills and ponyfills
+* [ ] ~New dojo platform for polyfills and ponyfills~
 * [x] Functional approach to defining a routing outlet [(#63)](https://github.com/dojo/framework/pull/63)
 * [x] ActiveLink in Routing [(#33)](https://github.com/dojo/framework/pull/33)
 * [x] Decorator to implicitly call invalidate for a widget on setting a property [(#75)](https://github.com/dojo/framework/pull/75)
-* [ ] Widget that provides a prompt before a route transition to prevent a user navigating away [(#73)](https://github.com/dojo/framework/issues/73)
+* [ ] ~Widget that provides a prompt before a route transition to prevent a user navigating away~ [(#73)](https://github.com/dojo/framework/issues/73)
 * [x] Local storage middleware for Stores [(#65)](https://github.com/dojo/framework/pull/65)
 * [x] StoreProvider component to inject the store into an application [(#77)](https://github.com/dojo/framework/pull/77)
 
 ## CLI
 
 * [x] Zero configuration, route-based code splitting [(#122)](https://github.com/dojo/cli-build-app/issues/122)
-* [ ] Zero configuration code splitting based on build time rendering heuristics [(#123)](https://github.com/dojo/cli-build-app/issues/123)
+* [ ] ~Zero configuration code splitting based on build time rendering heuristics~ [(#123)](https://github.com/dojo/cli-build-app/issues/123)
 * [x] Support static resources in build commands [(#130)](https://github.com/dojo/cli-build-app/pull/130) & [(#131)](https://github.com/dojo/cli-build-app/pull/131)
 * [x] Externals support for build app command [(#31)](https://github.com/dojo/cli-build-app/pull/31)
-* [ ] Theme build command [(#1)](https://github.com/dojo/cli-build-theme/issues/1)
-* [ ] New widget library target for cli-build-widget [(#35)](https://github.com/dojo/cli-build-widget/issues/35)
-* [ ] .dojorc validation [(#241)](https://github.com/dojo/cli/issues/241)
-* [ ] Ability to save arguments from cli to .dojorc [(#211)](https://github.com/dojo/cli/issues/211)
+* [x] Theme build command [(#1)](https://github.com/dojo/cli-build-theme/issues/1)
+* [ ] ~New widget library target for cli-build-widget~ [(#35)](https://github.com/dojo/cli-build-widget/issues/35)
+* [x] .dojorc validation [(#241)](https://github.com/dojo/cli/issues/241)
+* [ ] ~Ability to save arguments from cli to .dojorc~ [(#211)](https://github.com/dojo/cli/issues/211)
 * [x] Update postcss-cssnext to postcss-preset-env [(#139)](https://github.com/dojo/cli-build-app/pull/139)
-* [ ] Do not compile CSS variables for evergreen builds 
+* [ ] ~Do not compile CSS variables for evergreen builds~ 
 
 ## Widgets & Themes
 
-* [ ] Leverage @dojo/scripts for widgets and themes
+* [ ] ~Leverage @dojo/scripts for widgets and themes~
 * [x] Process themes through PostCSS/css-modules for distributable and continue to deliver the source CSS
-* [ ] Revisit api consistency and document approaches for widgets
-* [ ] New Widgets
-  * [ ] Input Chip
-  * [ ] Date picker
-  * [ ] Snackbar
-  * [ ] Menu
-  * [ ] Card
+* [ ] ~Revisit api consistency and document approaches for widgets~
+* [ ] ~New Widgets~
+  * [ ] ~Input Chip~
+  * [ ] ~Date picker~
+  * [ ] ~Snackbar~
+  * [ ] ~Menu~
+  * [ ] ~Card~
 
 ## Community
 
 * [x] Resolves typings issues when using codesandbox with Dojo
-* [ ] Fix theming support for dojo/widgets on codesandbox
-* [ ] Enable TSX to be used on codesandbox with Dojo
+* [x] Fix theming support for dojo/widgets on codesandbox
+* [ ] ~Enable TSX to be used on codesandbox with Dojo~
 
 # 3.0.0 (Jul 2018) ✅
 
