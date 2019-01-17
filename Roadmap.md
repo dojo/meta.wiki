@@ -1,5 +1,5 @@
 
-# Future Ideas
+# Future
 
 * [ ] Enhanced VDOM scheduler for better perceived performance.
 * [ ] Built-in VDOM windowing support.
