@@ -21,7 +21,7 @@
 * [ ] Assertion templates for testing complex widgets.
 * [ ] `before` and `after` middleware for stores.
 * [ ] Extended support in Build Time Rendering for `StateHistory` routing.
-* [ ] Dojo Blocks - NodeJS execution during build time rendering.
+* [ ] Dojo Blocks - Node.js execution during build time rendering.
 * [ ] Consolidated `watch` option for build app command that supports automatic refreshing the browser.
 
 # 4.0.0 (15th Oct 2018)
