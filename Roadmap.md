@@ -18,7 +18,7 @@
 
 * [ ] TBD
 
-# 5.0.0 (28th Jan 2019)
+# 5.0.0 (28th Jan 2019) ✅
 
 * [x] Extended TypeScript support for 3.2.x.
 * [x] Improved runtime and build support for using polyfills.
@@ -28,7 +28,7 @@
 * [x] Dojo Blocks - Node.js execution during build time rendering.
 * [x] Consolidated `watch` option for build app command that supports automatic refreshing the browser.
 
-# 4.0.0 (15th Oct 2018)
+# 4.0.0 (15th Oct 2018) ✅
 
 ## Framework
 
