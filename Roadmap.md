@@ -14,15 +14,19 @@
 * [ ] Creating widgets using a functional pattern.
 * [ ] Server side rendering support for Dojo.
 
-# 5.0.0 (Early 2019)
+# 6.0.0 (Q2 2019)
 
-* [ ] Extended TypeScript support for 3.2.x.
-* [ ] Improved runtime and build support for using polyfills.
-* [ ] Assertion templates for testing complex widgets.
-* [ ] `before` and `after` middleware for stores.
-* [ ] Extended support in Build Time Rendering for `StateHistory` routing.
-* [ ] Dojo Blocks - Node.js execution during build time rendering.
-* [ ] Consolidated `watch` option for build app command that supports automatic refreshing the browser.
+* [ ] TBD
+
+# 5.0.0 (28th Jan 2019)
+
+* [x] Extended TypeScript support for 3.2.x.
+* [x] Improved runtime and build support for using polyfills.
+* [x] Assertion templates for testing complex widgets.
+* [x] `before` and `after` middleware for stores.
+* [x] Extended support in Build Time Rendering for `StateHistory` routing.
+* [x] Dojo Blocks - Node.js execution during build time rendering.
+* [x] Consolidated `watch` option for build app command that supports automatic refreshing the browser.
 
 # 4.0.0 (15th Oct 2018)
 
