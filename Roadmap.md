@@ -13,19 +13,19 @@
 # 6.0.0 (Q2 2019)
 
 * [ ] Dojo Labs! Early access to future and experimental Dojo features.
-* [ ] Abstraction built on `@dojo/framework/stores` for working with resources (https://github.com/dojo/labs/issues/2)
-* [ ] Dynamic path registration for build time rendering (https://github.com/dojo/webpack-contrib/issues/134)
-* [ ] New widget library target for cli-build-widget [(#35)](https://github.com/dojo/cli-build-widget/issues/35).
-* [ ] Serving gzip by default when using `serve` options (https://github.com/dojo/cli-build-app/issues/254)
-* [ ] Support minimatch/globs for matching source files in the `.dojorc` bundling configuration (https://github.com/dojo/cli-build-app/issues/250)
-* [ ] Automatically register known framework injectors (https://github.com/dojo/framework/issues/285)
-* [ ] Built-in method for mocking shim fetch module (https://github.com/dojo/framework/issues/275)
-* [ ] Suite of provider widgets for working with generic, theme and i18n injectors (https://github.com/dojo/framework/issues/258 & https://github.com/dojo/framework/issues/257 & https://github.com/dojo/framework/issues/256)
-* [ ] Improved ergonomics working with dojo widgets programmatically, replacing `w()` (https://github.com/dojo/framework/issues/267)
-* [ ] Expose existing shim ponyfills as polyfills (https://github.com/dojo/framework/issues/279)
-* [ ] Merge `dojo/framework/core` and `dojo/framework/widget-core` into core (https://github.com/dojo/framework/issues/280)
-* [x] Improved ergonomics for `@dojo/framework/stores` state updates using `Proxy`s (https://github.com/dojo/framework/issues/40)
-* [x] Pluggable state management for `@dojo/framework/stores` (https://github.com/dojo/framework/issues/48)
+* [ ] Abstraction built on `@dojo/framework/stores` for working with resources [(labs#2)](https://github.com/dojo/labs/issues/2)
+* [ ] Dynamic path registration for build time rendering [(webpack-contrib#134)](https://github.com/dojo/webpack-contrib/issues/134)
+* [ ] New widget library target for cli-build-widget [(cli-build-widget#35)](https://github.com/dojo/cli-build-widget/issues/35).
+* [ ] Serving gzip by default when using `serve` options [(cli-build-app#254)](https://github.com/dojo/cli-build-app/issues/254)
+* [ ] Support minimatch/globs for matching source files in the `.dojorc` bundling configuration [(cli-build-app#250)](https://github.com/dojo/cli-build-app/issues/250)
+* [ ] Automatically register known framework injectors [(framework#285)](https://github.com/dojo/framework/issues/285)
+* [ ] Built-in method for mocking shim fetch module [(framework#275)](https://github.com/dojo/framework/issues/275)
+* [ ] Suite of provider widgets for working with generic, theme and i18n injectors ([framework#225](https://github.com/dojo/framework/issues/258) & [framework#257](https://github.com/dojo/framework/issues/257) & [framework#256](https://github.com/dojo/framework/issues/256))
+* [ ] Improved ergonomics working with dojo widgets programmatically, replacing `w()` [(framework#267)](https://github.com/dojo/framework/issues/267)
+* [ ] Expose existing shim ponyfills as polyfills [(framework#279)](https://github.com/dojo/framework/issues/279)
+* [ ] Merge `dojo/framework/core` and `dojo/framework/widget-core` into core [(framework#280)](https://github.com/dojo/framework/issues/280)
+* [x] Improved ergonomics for `@dojo/framework/stores` state updates using `Proxy`s [(framework#40)](https://github.com/dojo/framework/issues/40)
+* [x] Pluggable state management for `@dojo/framework/stores` [(framework#48)](https://github.com/dojo/framework/issues/48)
 
 # 5.0.0 (28th Jan 2019) ✅
 
