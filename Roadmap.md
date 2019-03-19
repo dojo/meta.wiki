@@ -21,7 +21,7 @@
 * [ ] Automatically register known framework injectors [(framework#285)](https://github.com/dojo/framework/issues/285)
 * [ ] Built-in method for mocking/replacing shim modules [(framework#275)](https://github.com/dojo/framework/issues/275)
 * [ ] Suite of provider widgets for working with generic, theme and i18n injectors ([framework#225](https://github.com/dojo/framework/issues/258) & [framework#257](https://github.com/dojo/framework/issues/257) & [framework#256](https://github.com/dojo/framework/issues/256))
-* [ ] replacing `w()` with a factory function for better inference of widget properties [(framework#267)](https://github.com/dojo/framework/issues/267)
+* [ ] Replacing `w()` with a factory function for better inference of widget properties [(framework#267)](https://github.com/dojo/framework/issues/267)
 * [ ] Improving the consistency of dojo/shim [(framework#279)](https://github.com/dojo/framework/issues/279)
 * [ ] Merge `dojo/framework/core` and `dojo/framework/widget-core` into core [(framework#280)](https://github.com/dojo/framework/issues/280)
 * [x] Improved ergonomics for `@dojo/framework/stores` state updates using `Proxy`s [(framework#40)](https://github.com/dojo/framework/issues/40)
