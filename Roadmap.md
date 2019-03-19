@@ -3,11 +3,7 @@
 
 * [ ] Enhanced VDOM scheduler for better perceived performance.
 * [ ] Built-in VDOM windowing support.
-* [ ] Pluggable state implementation for stores.
-* [ ] Improved ergonomics for stores state updates using Proxys.
-* [ ] Stores abstraction that for dealing with resources throughout an application.
 * [ ] New CLI testing command dedicated for unit tests.
-* [ ] New widget library target for cli-build-widget [(#35)](https://github.com/dojo/cli-build-widget/issues/35).
 * [ ] Zero configuration code splitting based on build time rendering heuristics for the critical path.
 * [ ] Dojo application dashboard, building on the existing dojo bundle analyzer.
 * [ ] Dojo browser development tools.
@@ -16,7 +12,20 @@
 
 # 6.0.0 (Q2 2019)
 
-* [ ] TBD
+* [ ] Dojo Labs! Early access to future and experimental Dojo features.
+* [ ] Abstraction built on `@dojo/framework/stores` for working with resources (https://github.com/dojo/labs/issues/2)
+* [ ] Dynamic path registration for build time rendering (https://github.com/dojo/webpack-contrib/issues/134)
+* [ ] New widget library target for cli-build-widget [(#35)](https://github.com/dojo/cli-build-widget/issues/35).
+* [ ] Serving gzip by default when using `serve` options (https://github.com/dojo/cli-build-app/issues/254)
+* [ ] Support minimatch/globs for matching source files in the `.dojorc` bundling configuration (https://github.com/dojo/cli-build-app/issues/250)
+* [ ] Automatically register known framework injectors (https://github.com/dojo/framework/issues/285)
+* [ ] Built-in method for mocking shim fetch module (https://github.com/dojo/framework/issues/275)
+* [ ] Suite of provider widgets for working with generic, theme and i18n injectors (https://github.com/dojo/framework/issues/258 & https://github.com/dojo/framework/issues/257 & https://github.com/dojo/framework/issues/256)
+* [ ] Improved ergonomics working with dojo widgets programmatically, replacing `w()` (https://github.com/dojo/framework/issues/267)
+* [ ] Expose existing shim ponyfills as polyfills (https://github.com/dojo/framework/issues/279)
+* [ ] Merge `dojo/framework/core` and `dojo/framework/widget-core` into core (https://github.com/dojo/framework/issues/280)
+* [x] Improved ergonomics for `@dojo/framework/stores` state updates using `Proxy`s (https://github.com/dojo/framework/issues/40)
+* [x] Pluggable state management for `@dojo/framework/stores` (https://github.com/dojo/framework/issues/48)
 
 # 5.0.0 (28th Jan 2019) ✅
 
